@@ -24,6 +24,9 @@ from urllib.parse import urljoin
 import requests
 from bs4 import BeautifulSoup
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import agenda  # noqa: E402
+
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 UA = "HagueArtRandomiser/1.0 (personal, non-commercial; daily refresh)"
@@ -41,14 +44,17 @@ DUTCH_MONTHS = {
 
 # keyword -> type; first match wins, so order matters (most specific first)
 TYPE_KEYWORDS = [
-    ("opening", r"\b(opening|vernissage|launch|lancering|preview|finissage|closing party)\b"),
-    ("performance", r"\b(performance|performances|perform|dans|dance|theater|theatre)\b"),
-    ("lecture", r"\b(lecture|lezing|talk|artist talk|gesprek|symposium|debate|debat|panel|in conversation)\b"),
-    ("screening", r"\b(screening|film|vertoning|cinema)\b"),
-    ("music", r"\b(concert|live music|dj|listening session|sound ?walk|soundscape)\b"),
-    ("workshop", r"\b(workshop|masterclass|course|cursus|reading group|leesgroep)\b"),
-    ("tour", r"\b(tour|rondleiding|guided|walk|wandeling)\b"),
+    ("opening", r"\b(opening|vernissage|launch|lancering|book presentation|boekpresentatie|finissage|closing party)\b"),
+    ("performance", r"\b(performance|performances|perform|dans|dance|ballet|ndt|theater|theatre|voorstelling)\b"),
+    ("lecture", r"\b(lecture|lezing|talk|artist talk|gesprek|symposium|debate|debat|panel|in conversation|poetry|poëzie)\b"),
+    ("screening", r"\b(screening|film|filmavond|vertoning|cinema)\b"),
+    ("music", r"\b(concert|concerts|lunchconcert\w*|live music|dj|listening session|sound ?walk|soundscape|"
+              r"orkest|orchestra|symphon\w*|symfoni\w*|kwintet|quintet|kwartet|quartet|trio|jazz|klassiek\w*|"
+              r"pop|folk|opera|recital|live)\b"),
+    ("workshop", r"\b(workshop|masterclass|course|cursus|reading group|leesgroep|open atelier|open studio)\b"),
+    ("tour", r"\b(rondleiding\w*|guided tour|tour of|walk|wandeling|stadswandeling)\b"),
 ]
+DESC_TYPES_SKIP = {"opening", "tour"}  # descriptions mention "opening hours", "Europe Tour" etc.
 
 
 def log(*a):
@@ -76,15 +82,25 @@ def norm(s: str) -> str:
     return re.sub(r"\s+", " ", s).strip()
 
 
+STOP = {"the", "a", "an", "of", "and", "de", "het", "een", "van", "en", "in", "on", "at", "x", "-", "–"}
+
+
+def _words(s: str) -> set:
+    return {w for w in re.findall(r"[a-z0-9à-ÿ]+", s.lower()) if w not in STOP and len(w) > 1}
+
+
 def classify(title: str, desc: str = "", start: str | None = None, end: str | None = None) -> str:
-    text = f"{title} {desc[:300]}".lower()
+    """Title keywords decide first. The description only helps single-day items, and never for
+    words it often uses loosely ("opening hours", "on tour"). Multi-day items default to exhibition."""
+    tl, dl = title.lower(), desc[:300].lower()
+    single = bool(start and end and start == end)
     for t, pat in TYPE_KEYWORDS:
-        if re.search(pat, text):
-            # a long-running show whose description merely mentions a "talk" is still an exhibition
-            if start and end and start != end and t not in ("opening",) and not re.search(pat, title.lower()):
-                continue
+        if re.search(pat, tl):
             return t
-    if start and end and start == end:
+    if single:
+        for t, pat in TYPE_KEYWORDS:
+            if t not in DESC_TYPES_SKIP and re.search(pat, dl):
+                return t
         return "event"
     return "exhibition"
 
@@ -249,13 +265,26 @@ def _ld_date(v):
     return (m.group(1), m.group(2)) if m else (None, None)
 
 
-def scrape_jsonld(venue) -> list:
-    url = venue.get("agenda_url") or venue.get("website")
-    if not url:
+def scrape_venue_site(venue) -> list:
+    """Agenda pages (generic card reader + JSON-LD) when `agenda_url` is set, else JSON-LD on the homepage."""
+    urls = venue.get("agenda_url") or venue.get("website")
+    if not urls:
         return []
-    html = get(url)
-    if not html:
-        return []
+    urls = urls if isinstance(urls, list) else [urls]
+    out = []
+    for url in urls:
+        html = get(url)
+        if not html:
+            continue
+        out += jsonld_events(venue, html, url)
+        if venue.get("agenda_url"):
+            for it in agenda.extract(html, url, TODAY, venue.get("agenda_selector"), venue.get("agenda_exclude")):
+                out.append(mk_event(venue, it["title"], it["start"], it["end"], it["time"], it["url"],
+                                    "venue agenda", it["context"], type_=it.get("type")))
+    return out
+
+
+def jsonld_events(venue, html: str, url: str) -> list:
     out = []
     soup = BeautifulSoup(html, "lxml")
     for sc in soup.find_all("script", type="application/ld+json"):
@@ -298,12 +327,12 @@ def main():
     all_events += hz
     log(f"  {len(hz)} exhibitions, {len(nights)} Hoogtij nights")
 
-    log("Venue websites (JSON-LD) …")
+    log("Venue websites (agenda pages + JSON-LD) …")
     for v in venues:
-        if v.get("skip_jsonld"):
+        if v.get("skip_jsonld") and not v.get("agenda_url"):
             continue
-        evs = scrape_jsonld(v)
-        if evs:
+        evs = [e for e in scrape_venue_site(v) if e["end"] >= TODAY.isoformat()]
+        if evs or v.get("agenda_url"):
             log(f"  {v['name']}: {len(evs)}")
         all_events += evs
 
@@ -313,20 +342,36 @@ def main():
         all_events += seed
         log(f"Seed snapshot: {len(seed)}")
 
-    # Drop past events, dedupe (same venue + similar title + overlapping dates)
-    keep, seen = [], {}
+    # Drop past events; merge duplicates from different sources (same venue, one title a prefix of the
+    # other — "Universal Language" vs "Universal Language - <artists>" — and overlapping dates).
+    # Sources are listed most-trusted first (Hoogtij, venue agenda, snapshot), so the first record wins.
+    keep = []
     for e in all_events:
         if e["end"] < TODAY.isoformat():
             continue
-        key = (e["venue_id"], norm(e["title"])[:40], e["start"] if e["one_off"] else "")
-        if key in seen:
-            prev = seen[key]
-            # prefer richer record
+        t = norm(e["title"])
+        dup = None
+        for p in keep:
+            if p["venue_id"] != e["venue_id"] or p["one_off"] != e["one_off"]:
+                continue
+            pt = norm(p["title"])
+            short = min(len(t), len(pt))
+            same_title = pt == t or (short >= 10 and (pt.startswith(t) or t.startswith(pt)))
+            if not same_title and not e["one_off"]:
+                # word-level: "Kathy Acker" ⊂ "Blood, Guts, and Anarchy - The Work of Kathy Acker",
+                # "Weekend - Julie Peeters" = "Julie Peeters - Weekend"
+                a, b = _words(t), _words(pt)
+                small, big = (a, b) if len(a) <= len(b) else (b, a)
+                same_title = len(small) >= 2 and small <= big
+            overlap = p["start"] <= e["end"] and e["start"] <= p["end"]
+            if same_title and (overlap if not e["one_off"] else p["start"] == e["start"]):
+                dup = p
+                break
+        if dup:
             for k, val in e.items():
-                if not prev.get(k) and val:
-                    prev[k] = val
+                if not dup.get(k) and val:
+                    dup[k] = val
             continue
-        seen[key] = e
         keep.append(e)
     keep.sort(key=lambda e: (e["start"], e["title"]))
 

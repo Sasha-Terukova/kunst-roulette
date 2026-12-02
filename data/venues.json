@@ -20,6 +20,26 @@
   "aliases": []
  },
  {
+  "id": "amare",
+  "name": "Amare",
+  "kinds": [
+   "stage"
+  ],
+  "art": true,
+  "address": "Spuiplein 150, 2511 DG, Den Haag",
+  "website": "https://www.amare.nl/",
+  "hours": {},
+  "hours_note": "Home of the Residentie Orkest, NDT and the Royal Conservatoire. Shows up when there's a performance.",
+  "hoogtij": null,
+  "denhaag": null,
+  "aliases": [
+   "Amare Den Haag"
+  ],
+  "agenda_url": "https://www.amare.nl/nl/agenda",
+  "agenda_selector": "li.eventCard",
+  "agenda_exclude": "Nieuwe Kerk"
+ },
+ {
   "id": "anna-and-co",
   "name": "ANNA & Co",
   "kinds": [
@@ -182,7 +202,8 @@
   "hours_note": "Gallery and bookshop hours.",
   "hoogtij": "https://www.hoogtij.net/galerie/billytown-2-3/",
   "denhaag": "https://denhaag.com/en/billytown",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.billytown.org/"
  },
  {
   "id": "bink36",
@@ -419,7 +440,8 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/escher-in-the-palace",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.escherinhetpaleis.nl/en/whats-on/agenda"
  },
  {
   "id": "europa-experience",
@@ -599,7 +621,8 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/haagse-kunstkring",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://haagsekunstkring.nl/activiteiten"
  },
  {
   "id": "heden",
@@ -728,7 +751,8 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/kunstmuseum-den-haag",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.kunstmuseum.nl/en/exhibitions"
  },
  {
   "id": "livingstone-gallery",
@@ -921,7 +945,8 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/museum-beelden-aan-zee",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.beeldenaanzee.nl/en/activities"
  },
  {
   "id": "museum-bredius",
@@ -1176,6 +1201,10 @@
   "denhaag": "https://denhaag.com/en/nest",
   "aliases": [
    "NEST"
+  ],
+  "agenda_url": [
+   "https://www.nestruimte.nl/events",
+   "https://www.nestruimte.nl/exhibitions"
   ]
  },
  {
@@ -1233,7 +1262,8 @@
   "hours_note": null,
   "hoogtij": "https://www.hoogtij.net/galerie/page-not-found/",
   "denhaag": "https://denhaag.com/en/page-not-found",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://page-not-found.nl/events/"
  },
  {
   "id": "paper-art-and-design",
@@ -1266,7 +1296,8 @@
   "hours_note": "Open during exhibitions (usually Hoogtij nights) and by appointment.",
   "hoogtij": "https://www.hoogtij.net/galerie/parterretrap/",
   "denhaag": null,
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://parterretrap.nl"
  },
  {
   "id": "paulus-potter-s-house",
@@ -1376,7 +1407,8 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/pulchri-studio",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.pulchri.nl/nl/agenda/"
  },
  {
   "id": "quartair",
@@ -1435,7 +1467,8 @@
   "denhaag": "https://denhaag.com/en/rijksmuseum-meermanno",
   "aliases": [
    "Huis van het Boek"
-  ]
+  ],
+  "agenda_url": "https://rijksmuseummeermanno.nl/en/see-do-learn/activities"
  },
  {
   "id": "royal-delft-museum",
@@ -1603,7 +1636,8 @@
   "hours_note": null,
   "hoogtij": "https://www.hoogtij.net/galerie/stroom/",
   "denhaag": "https://denhaag.com/en/stroom-den-haag",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://stroom.nl/stroom-algemeen/activiteiten"
  },
  {
   "id": "the-balcony",
@@ -1659,7 +1693,8 @@
   "denhaag": "https://denhaag.com/en/the-grey-space-in-the-middle",
   "aliases": [
    "The Grey Space in the Middle"
-  ]
+  ],
+  "agenda_url": "https://thegreyspace.net/program/"
  },
  {
   "id": "the-hague-historical-museum",
@@ -1749,7 +1784,8 @@
   "hours_note": "Hours unknown — check the website.",
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/trixie",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.trixiethehague.nl/events/"
  },
  {
   "id": "van-buul-gallery",
@@ -1790,7 +1826,9 @@
   "hours_note": null,
   "hoogtij": null,
   "denhaag": "https://denhaag.com/en/west-den-haag-former-american-embassy",
-  "aliases": []
+  "aliases": [],
+  "agenda_url": "https://www.westdenhaag.nl/exhibitions",
+  "agenda_selector": "div.clearfix.section_medium"
  },
  {
   "id": "west-testforum",

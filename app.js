@@ -3,8 +3,8 @@
 
 const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 const WEEK_GOAL = 3;
-const KIND_LABEL = { museum: "Museums", gallery: "Galleries", "artist-run": "Artist-run" };
-const KIND_SINGULAR = { museum: "Museum", gallery: "Gallery", "artist-run": "Artist-run space" };
+const KIND_LABEL = { museum: "Museums", gallery: "Galleries", "artist-run": "Artist-run", stage: "Music & dance" };
+const KIND_SINGULAR = { museum: "Museum", gallery: "Gallery", "artist-run": "Artist-run space", stage: "Music & dance venue" };
 const TYPE_LABEL = {
   opening: "Opening", lecture: "Talk / lecture", performance: "Performance", screening: "Screening",
   music: "Music", workshop: "Workshop", tour: "Tour", event: "Event", exhibition: "Exhibition",
@@ -23,7 +23,12 @@ const store = {
   set(key, val) { try { localStorage.setItem(key, JSON.stringify(val)); } catch { /* private mode */ } },
 };
 let visits = store.get(STORE_KEY, []);
-let prefs = Object.assign({ kinds: ["museum", "gallery", "artist-run"], unvisited: false, minLeft: 45, artOnly: true }, store.get(PREF_KEY, {}));
+let prefs = Object.assign({ kinds: Object.keys(KIND_LABEL), unvisited: false, minLeft: 45, artOnly: true }, store.get(PREF_KEY, {}));
+// kinds added in a later version start switched on, even for saved preferences
+for (const k of Object.keys(KIND_LABEL)) {
+  if (!(prefs.seenKinds || []).includes(k) && !prefs.kinds.includes(k)) prefs.kinds.push(k);
+}
+prefs.seenKinds = Object.keys(KIND_LABEL);
 const saveVisits = () => store.set(STORE_KEY, visits);
 const savePrefs = () => store.set(PREF_KEY, prefs);
 
@@ -157,14 +162,23 @@ function openCandidates(when) {
     const until = openUntil(v, when);
     if (until === null) continue;
     if (until - t < prefs.minLeft) continue;
+    // only places where there is actually something to see or do at that time
+    if (!currentShows(v, when).length) continue;
     out.push({ v, until });
   }
   return out;
 }
+/* What's on at venue v at moment `when`: ongoing exhibitions, plus timed one-off events that are running
+   or start within the next 90 minutes. A talk at 20:00 doesn't make a gallery worth a visit at 14:00. */
 function currentShows(v, when) {
-  const ds = isoDate(when);
+  const ds = isoDate(when), t = when.getHours() * 60 + when.getMinutes();
   return eventsAt(v.id)
-    .filter((e) => e.start <= ds && e.end >= ds)
+    .filter((e) => {
+      if (e.start > ds || e.end < ds) return false;
+      if (!e.one_off || !e.time) return true;
+      const r = parseRanges(e.time)[0];
+      return !r || (r[0] - 90 <= t && t < r[1]);
+    })
     .sort((a, b) => (b.one_off - a.one_off) || a.start.localeCompare(b.start));
 }
 function upcomingAt(v, when) {
@@ -175,8 +189,8 @@ function upcomingAt(v, when) {
 function updateRandHint() {
   const n = openCandidates(randWhen()).length;
   $("#randHint").textContent = n
-    ? `${n} place${n === 1 ? "" : "s"} open at that time.`
-    : "Nothing open then (with these options). Try another time.";
+    ? `${n} place${n === 1 ? "" : "s"} open with something on at that time.`
+    : "Nowhere open with something on then (with these options). Try another time.";
 }
 
 let lastPick = null;
@@ -187,10 +201,10 @@ function randomise() {
   btn.classList.remove("rolling"); void btn.offsetWidth; btn.classList.add("rolling");
   if (!cands.length) { $("#randResult").innerHTML = `<div class="card empty">Nothing open at ${fromMin(when.getHours() * 60 + when.getMinutes())} on ${fmtDate(isoDate(when))}.<br>Try another time, or widen the options.</div>`; return; }
   if (cands.length > 1 && lastPick) cands = cands.filter((c) => c.v.id !== lastPick);
-  // weights: places with a known current show ×2, unvisited ×3 when preferred
+  // weights: a one-off event happening now ×3 (openings, talks…), unvisited ×3 when preferred
   const weights = cands.map(({ v }) => {
     let w = 1;
-    if (currentShows(v, when).length) w *= 2;
+    if (currentShows(v, when).some((e) => e.one_off)) w *= 3;
     if (prefs.unvisited && !visitedCount(v.id)) w *= 3;
     return w;
   });
