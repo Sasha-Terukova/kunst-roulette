@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kunst Roulette</title>
+<meta name="description" content="Random open art space in The Hague, plus a weekly visit streak.">
+<meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16140f" media="(prefers-color-scheme: dark)">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <h1>Kunst<span>Roulette</span></h1>
+  <div class="week-pill" id="weekPill" title="Visits this week (goal 3)"></div>
+</header>
+
+<main>
+  <!-- ============ RANDOMISE ============ -->
+  <section id="tab-random" class="tab active" aria-labelledby="t-random">
+    <div class="when-row">
+      <label for="randWhen">When</label>
+      <input type="datetime-local" id="randWhen">
+      <button class="ghost small" id="randNow" type="button">Now</button>
+    </div>
+    <details class="filters">
+      <summary>Options</summary>
+      <div class="chips" id="randKinds"></div>
+      <label class="check"><input type="checkbox" id="randArtOnly"> Only art places (skip history, cars, archives…)</label>
+      <label class="check"><input type="checkbox" id="randUnvisited"> Prefer places I haven't been to</label>
+      <label class="row">Need at least
+        <select id="randMinLeft">
+          <option value="30">30 min</option>
+          <option value="45" selected>45 min</option>
+          <option value="60">1 hour</option>
+          <option value="90">1.5 hours</option>
+        </select> before closing</label>
+    </details>
+
+    <button class="big-btn" id="randBtn" type="button">
+      <span class="dice" aria-hidden="true">⚄</span> Randomise
+    </button>
+    <p class="hint" id="randHint"></p>
+    <div id="randResult"></div>
+  </section>
+
+  <!-- ============ EXPLORE ============ -->
+  <section id="tab-explore" class="tab" aria-labelledby="t-explore">
+    <input type="search" id="exSearch" placeholder="Search events, artists, places…" class="search">
+    <div class="chips" id="exWhen"></div>
+    <div class="chips" id="exTypes"></div>
+    <div class="chips" id="exKinds"></div>
+    <div class="toggles">
+      <label class="check"><input type="checkbox" id="exOneOff" checked> One-off events first</label>
+      <label class="check"><input type="checkbox" id="exHideExpo"> Hide ongoing exhibitions</label>
+      <label class="check"><input type="checkbox" id="exFree"> Free only</label>
+    </div>
+    <p class="hint" id="exCount"></p>
+    <div id="exList" class="list"></div>
+    <div class="web-search">
+      <h3>Search the web</h3>
+      <p class="hint">Not every venue publishes its agenda in a way the app can read. These open a web search with your filters already filled in:</p>
+      <div id="webLinks" class="chips"></div>
+    </div>
+  </section>
+
+  <!-- ============ STREAK ============ -->
+  <section id="tab-streak" class="tab" aria-labelledby="t-streak">
+    <div class="stats" id="stats"></div>
+    <div class="cal-head">
+      <button class="ghost small" id="calPrev" type="button" aria-label="Previous month">‹</button>
+      <h2 id="calTitle"></h2>
+      <button class="ghost small" id="calNext" type="button" aria-label="Next month">›</button>
+    </div>
+    <div class="cal" id="cal"></div>
+    <p class="hint">A week (Mon–Sun) counts as complete at 3 visits. Your streak is the number of complete weeks in a row.</p>
+
+    <details class="filters" id="logForm">
+      <summary>Log a visit manually</summary>
+      <label class="row">Place <select id="logVenue"></select></label>
+      <label class="row">What <input id="logTitle" placeholder="Exhibition / event (optional)"></label>
+      <label class="row">Date <input type="date" id="logDate"></label>
+      <button class="btn" id="logBtn" type="button">Add visit</button>
+    </details>
+
+    <h3>Visits</h3>
+    <div id="visitList" class="list"></div>
+
+    <details class="filters">
+      <summary>Backup</summary>
+      <p class="hint">Visits are saved only in this browser. Export them now and then, or move them to another device.</p>
+      <button class="ghost" id="exportBtn" type="button">Export visits</button>
+      <label class="ghost file-btn">Import visits<input type="file" id="importFile" accept="application/json" hidden></label>
+    </details>
+    <p class="hint" id="dataInfo"></p>
+  </section>
+</main>
+
+<nav class="tabbar" role="tablist">
+  <button role="tab" id="t-random" data-tab="random" class="active" aria-selected="true"><span>⚄</span>Randomise</button>
+  <button role="tab" id="t-explore" data-tab="explore" aria-selected="false"><span>◎</span>Explore</button>
+  <button role="tab" id="t-streak" data-tab="streak" aria-selected="false"><span>▦</span>Streak</button>
+</nav>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>

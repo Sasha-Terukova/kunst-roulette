@@ -1,0 +1,1862 @@
+[
+ {
+  "id": "1646",
+  "name": "1646",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Boekhorststraat 125, 2512CN, Den Haag",
+  "website": "https://www.1646.nl/",
+  "hours": {
+   "thu": "13:00 - 21:00",
+   "fri": "13:00 - 18:00",
+   "sat": "13:00 - 18:00",
+   "sun": "13:00 - 18:00"
+  },
+  "hours_note": "Open during exhibitions.",
+  "hoogtij": "https://www.hoogtij.net/galerie/1646/",
+  "denhaag": "https://denhaag.com/en/1646",
+  "aliases": []
+ },
+ {
+  "id": "anna-and-co",
+  "name": "ANNA & Co",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Wilhelmina van Pruisenweg 55, 2595AN, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/anna-co",
+  "aliases": []
+ },
+ {
+  "id": "artibrak",
+  "name": "ArtiBrak",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Herenstraat 76, 2271CK, Voorburg",
+  "website": "https://www.artibrak.nl/",
+  "hours": {
+   "wed": "13:00 - 17:00",
+   "thu": "13:00 - 17:00",
+   "fri": "13:00 - 17:00",
+   "sat": "12:00 - 16:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/artibrak",
+  "aliases": []
+ },
+ {
+  "id": "arttrium",
+  "name": "ARTtrium",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Turfmarkt 147, 2511DC, Den Haag",
+  "website": null,
+  "hours": {
+   "mon": "07:00 - 19:00",
+   "tue": "07:00 - 19:00",
+   "wed": "07:00 - 19:00",
+   "thu": "07:00 - 19:00",
+   "fri": "07:00 - 19:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/arttrium",
+  "aliases": []
+ },
+ {
+  "id": "atelier-ferron",
+  "name": "Atelier Ferron",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Hoge Zand 3, 2512 EK, Den Haag",
+  "website": "http://atelierferron.nl",
+  "hours": {
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00"
+  },
+  "hours_note": "Other days by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/atelier-ferron/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "ateliercomplex-de-besturing",
+  "name": "Ateliercomplex De Besturing",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Saturnusstraat 89, 2516AG, Den Haag",
+  "website": "https://debesturing.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/ateliercomplex-de-besturing",
+  "aliases": []
+ },
+ {
+  "id": "atlantikwall-museum-location-kijkduin",
+  "name": "Atlantikwall Museum - Location Kijkduin",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Deltaplein, 2554EJ, Den Haag",
+  "website": "https://atlantikwallmuseum.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/atlantikwall-museum-location-kijkduin",
+  "aliases": []
+ },
+ {
+  "id": "atlantikwall-museum-location-scheveningen",
+  "name": "Atlantikwall Museum - Location Scheveningen",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Badhuisweg 119-133, 2587CE, Den Haag",
+  "website": "https://atlantikwallmuseum.nl/",
+  "hours": {
+   "sun": "10:00 - 16:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/atlantikwall-museum-location-scheveningen",
+  "aliases": []
+ },
+ {
+  "id": "atrium-city-hall",
+  "name": "Atrium City Hall",
+  "kinds": [
+   "museum",
+   "gallery"
+  ],
+  "art": true,
+  "address": "Spui 70, 2511BT, Den Haag",
+  "website": "https://atriumcityhall.nl/en/",
+  "hours": {
+   "mon": "07:00 - 19:00",
+   "tue": "07:00 - 19:00",
+   "wed": "07:00 - 19:00",
+   "thu": "07:00 - 21:30",
+   "fri": "07:00 - 19:00",
+   "sat": "09:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/atrium-city-hall",
+  "aliases": []
+ },
+ {
+  "id": "billytown",
+  "name": "Billytown",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Helena van Doeverenplantsoen 3, 2512ZB, Den Haag",
+  "website": "https://www.billytown.org",
+  "hours": {
+   "fri": "13:00 - 18:00",
+   "sat": "13:00 - 18:00",
+   "sun": "13:00 - 18:00"
+  },
+  "hours_note": "Gallery and bookshop hours.",
+  "hoogtij": "https://www.hoogtij.net/galerie/billytown-2-3/",
+  "denhaag": "https://denhaag.com/en/billytown",
+  "aliases": []
+ },
+ {
+  "id": "bink36",
+  "name": "Bink36",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Binckhorstlaan 36, 2516BE, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/bink36",
+  "aliases": []
+ },
+ {
+  "id": "children-s-book-museum",
+  "name": "Children's Book Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Prins Willem-Alexanderhof 5, 2595BE, Den Haag",
+  "website": "https://literatuurmuseum.nl/en",
+  "hours": {
+   "tue": "10:30 - 17:00",
+   "wed": "10:30 - 17:00",
+   "thu": "10:30 - 17:00",
+   "fri": "10:30 - 17:00",
+   "sat": "09:00 - 17:00",
+   "sun": "09:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/childrens-book-museum",
+  "aliases": []
+ },
+ {
+  "id": "das-leben-am-haverkamp",
+  "name": "Das Leben am Haverkamp",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Stille Veerkade 19, 2512 BE, Den Haag",
+  "website": "https://www.daslebenamhaverkamp.com/",
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/das-leben-am-haverkamp/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "de-affiche-galerij",
+  "name": "De Affiche Galerij",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Grote Marktstraat 58, 2511BJ, Den Haag",
+  "website": null,
+  "hours": {
+   "mon": "05:30 - 23:30",
+   "tue": "05:30 - 23:30",
+   "wed": "05:30 - 23:30",
+   "thu": "05:30 - 23:30",
+   "fri": "05:30 - 23:30",
+   "sat": "06:00 - 23:30",
+   "sun": "07:00 - 23:30"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/de-affiche-galerij",
+  "aliases": []
+ },
+ {
+  "id": "de-grafische-werkplaats",
+  "name": "De Grafische Werkplaats",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Prinsegracht 16, 2512GA, Den Haag",
+  "website": "https://www.grafischewerkplaats.nl/en/",
+  "hours": {
+   "mon": "09:00 - 17:00",
+   "wed": "09:00 - 17:00",
+   "fri": "09:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/de-grafische-werkplaats",
+  "aliases": []
+ },
+ {
+  "id": "de-mesdag-collectie",
+  "name": "De Mesdag Collectie",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Laan van Meerdervoort 7-F, 2517AB, Den Haag",
+  "website": "https://www.demesdagcollectie.nl/en",
+  "hours": {
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00",
+   "sun": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/de-mesdag-collectie",
+  "aliases": []
+ },
+ {
+  "id": "de-twee-pauwen-gallery",
+  "name": "De Twee Pauwen Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Oranjestraat 1, 2514JB, Den Haag",
+  "website": "https://detweepauwen.nl",
+  "hours": {
+   "wed": "12:00 - 17:30",
+   "thu": "12:00 - 17:30",
+   "fri": "12:00 - 17:30",
+   "sat": "12:00 - 17:30",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/de-twee-pauwen-gallery",
+  "aliases": []
+ },
+ {
+  "id": "design-museum-dedel",
+  "name": "Design Museum Dedel",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Prinsegracht 15, 2512EW, Den Haag",
+  "website": "https://designmuseumdedel.nl",
+  "hours": {
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/design-museum-dedel",
+  "aliases": []
+ },
+ {
+  "id": "duivenvoorde-castle",
+  "name": "Duivenvoorde Castle",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Laan van Duivenvoorde 4, 2252AK, Voorschoten",
+  "website": "https://www.kasteelduivenvoorde.nl/en/plan-your-visit/",
+  "hours": {
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/duivenvoorde-castle",
+  "aliases": []
+ },
+ {
+  "id": "durst-britt-and-mayhew",
+  "name": "Dürst Britt & Mayhew",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Van Limburg Stirumstraat 47, 2515PB, Den Haag",
+  "website": "https://durstbrittmayhew.com/",
+  "hours": {
+   "thu": "12:00 - 18:00",
+   "fri": "12:00 - 18:00",
+   "sat": "12:00 - 18:00",
+   "sun": "12:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/durst-britt-mayhew-2/",
+  "denhaag": "https://denhaag.com/en/durst-britt-mayhew",
+  "aliases": [
+   "Z Dürst Britt & Mayhew",
+   "Durst Britt & Mayhew"
+  ]
+ },
+ {
+  "id": "energiekas",
+  "name": "EnergieKas",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Helena van Doeverenplantsoen 3 (rooftop), 2512 ZB, Den Haag",
+  "website": "https://www.energiekas.nl/",
+  "hours": {},
+  "hours_note": "Open when there is a programme.",
+  "hoogtij": "https://www.hoogtij.net/galerie/energiekas/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "escher-in-the-palace",
+  "name": "Escher in the Palace",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Lange Voorhout 74, 2514EH, Den Haag",
+  "website": "https://escherinhetpaleis.nl/?lang=en",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/escher-in-the-palace",
+  "aliases": []
+ },
+ {
+  "id": "europa-experience",
+  "name": "Europa Experience",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Grote Marktstraat 25, 2511BJ, Den Haag",
+  "website": "https://visiting.europarl.europa.eu/en/visitor-offer/other-locations/europa-experience/the-hague",
+  "hours": {
+   "mon": "09:30 - 17:30",
+   "tue": "09:30 - 17:30",
+   "wed": "09:30 - 17:30",
+   "thu": "09:30 - 17:30",
+   "fri": "09:30 - 17:30",
+   "sat": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/europa-experience",
+  "aliases": []
+ },
+ {
+  "id": "galerie-44",
+  "name": "Galerie 44",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Molenstraat 44, 2513BL, Den Haag",
+  "website": "https://denhaag.oudkatholiek.nl/",
+  "hours": {
+   "thu": "13:30 - 17:00",
+   "fri": "13:30 - 17:00",
+   "sat": "13:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/galerie-44",
+  "aliases": []
+ },
+ {
+  "id": "galerie-gabriels",
+  "name": "Galerie Gabriëls",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Noordeinde 103, 2514GE, Den Haag",
+  "website": "https://artweb.shop/?lang=en",
+  "hours": {
+   "fri": "13:00 - 17:00",
+   "sat": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/galerie-gabriels",
+  "aliases": []
+ },
+ {
+  "id": "galerie-helder",
+  "name": "Galerie Helder",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Tasmanstraat 188, 2518VT, Den Haag",
+  "website": "https://galeriehelder.nl",
+  "hours": {
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/galerie-helder",
+  "aliases": []
+ },
+ {
+  "id": "galerie-maurits-van-de-laar",
+  "name": "Galerie Maurits van de Laar",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Toussaintkade 49, 2513CL, Den Haag",
+  "website": "https://mauritsvandelaar.nl/",
+  "hours": {
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/galerie-maurits-van-de-laar/",
+  "denhaag": "https://denhaag.com/en/gallery-maurits-van-de-laar",
+  "aliases": [
+   "Gallery Maurits van de Laar"
+  ]
+ },
+ {
+  "id": "galerie-ramakers",
+  "name": "Galerie Ramakers",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Toussaintkade 51, 2513CL, Den Haag",
+  "website": "https://www.galerieramakers.nl/",
+  "hours": {
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/galerie-ramakers",
+  "aliases": []
+ },
+ {
+  "id": "gallery-prince-willem-v",
+  "name": "Gallery Prince Willem V",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Lange Vijverberg 33, 2513AC, Den Haag",
+  "website": "http://galerijprinswillemv.nl/",
+  "hours": {
+   "tue": "12:00 - 17:00",
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/gallery-prince-willem-v",
+  "aliases": []
+ },
+ {
+  "id": "grid",
+  "name": "GRID",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Looijerstraat 2, 2512 CK, Den Haag",
+  "website": "http://www.nevermindthegrid.com",
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/grid/",
+  "denhaag": null,
+  "aliases": [
+   "[GRID]"
+  ]
+ },
+ {
+  "id": "haagse-kunstkring",
+  "name": "Haagse Kunstkring",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Denneweg 64, 2514CJ, Den Haag",
+  "website": "https://www.haagsekunstkring.nl/",
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/haagse-kunstkring",
+  "aliases": []
+ },
+ {
+  "id": "heden",
+  "name": "Heden",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Doornstraat 1, 2584AL, Den Haag",
+  "website": "https://www.heden.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/heden",
+  "aliases": []
+ },
+ {
+  "id": "helicopter",
+  "name": "Helicopter",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Paviljoensgracht 18, 2512 BP, Den Haag",
+  "website": "https://helicopter.studio/",
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/helicopter/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "hok-gallery",
+  "name": "HOK Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Westeinde 61, 2512GV, Den Haag",
+  "website": "https://www.hokgallery.com/",
+  "hours": {
+   "fri": "13:00 - 17:00",
+   "sat": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/hok-gallery",
+  "aliases": []
+ },
+ {
+  "id": "kb-nationale-bibliotheek",
+  "name": "KB nationale bibliotheek",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Prins Willem-Alexanderhof 5, 2595BE, Den Haag",
+  "website": "https://www.kb.nl/en",
+  "hours": {
+   "mon": "10:00 - 17:00",
+   "tue": "10:00 - 20:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 16:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/kb-nationale-bibliotheek",
+  "aliases": []
+ },
+ {
+  "id": "kg95",
+  "name": "KG95",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Prinsegracht 64, 2512 GB, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/kg95/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "km21",
+  "name": "KM21",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Stadhouderslaan 43, 2517HV, Den Haag",
+  "website": "https://www.km21.nl/en",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/km21",
+  "aliases": []
+ },
+ {
+  "id": "kunstmuseum-den-haag",
+  "name": "Kunstmuseum Den Haag",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Stadhouderslaan 41, 2517HV, Den Haag",
+  "website": "https://www.kunstmuseum.nl/en",
+  "hours": {
+   "tue": "10:00 - 17:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00",
+   "sun": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/kunstmuseum-den-haag",
+  "aliases": []
+ },
+ {
+  "id": "livingstone-gallery",
+  "name": "Livingstone Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Anna Paulownastraat 70 A/B, 2518BH, Den Haag",
+  "website": "https://livingstonegallery.nl/",
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/livingstone-gallery",
+  "aliases": []
+ },
+ {
+  "id": "loosduins-museum-de-korenschuur",
+  "name": "Loosduins Museum De Korenschuur",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Margaretha van Hennebergweg 2a, 2552BA, Den Haag",
+  "website": "https://loosduinsmuseum.nl/",
+  "hours": {
+   "sat": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/loosduins-museum-de-korenschuur",
+  "aliases": []
+ },
+ {
+  "id": "louwman-museum",
+  "name": "Louwman Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Leidsestraatweg 57, 2594BB, Den Haag",
+  "website": "https://www.louwmanmuseum.nl/en/",
+  "hours": {
+   "tue": "10:00 - 17:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00",
+   "sun": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/louwman-museum",
+  "aliases": []
+ },
+ {
+  "id": "magic-lantern-museum",
+  "name": "Magic lantern Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Scheveningseweg 241, 2584AA, Den Haag",
+  "website": "http://toverlantaarnmuseum.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/magic-lantern-museum",
+  "aliases": []
+ },
+ {
+  "id": "maldoror-galerie",
+  "name": "Maldoror Galerie",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Wagenstraat 123, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/8/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "maldoror-studio",
+  "name": "Maldoror Studio",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Wagenstraat 104B, 2512 AZ, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/maldoror-studio/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "masonic-museum",
+  "name": "Masonic Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Javastraat 2b, 2585AM, Den Haag",
+  "website": null,
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/masonic-museum",
+  "aliases": []
+ },
+ {
+  "id": "mauritshuis",
+  "name": "Mauritshuis",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Plein 29, 2511CS, Den Haag",
+  "website": "https://www.mauritshuis.nl/en/",
+  "hours": {
+   "mon": "13:00 - 18:00",
+   "tue": "10:00 - 18:00",
+   "wed": "10:00 - 18:00",
+   "thu": "10:00 - 18:00",
+   "fri": "10:00 - 18:00",
+   "sat": "10:00 - 18:00",
+   "sun": "10:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/mauritshuis",
+  "aliases": []
+ },
+ {
+  "id": "museon-omniversum",
+  "name": "Museon - Omniversum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Stadhouderslaan 37, 2517HV, Den Haag",
+  "website": "https://www.museon-omniversum.nl/en/",
+  "hours": {
+   "mon": "09:30 - 17:00",
+   "tue": "09:30 - 17:00",
+   "wed": "09:30 - 17:00",
+   "thu": "09:30 - 17:00",
+   "fri": "09:30 - 17:00",
+   "sat": "09:30 - 17:00",
+   "sun": "09:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museon-omniversum",
+  "aliases": []
+ },
+ {
+  "id": "museum-beelden-aan-zee",
+  "name": "Museum Beelden aan Zee",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Harteveltstraat 1, 2586EL, Den Haag",
+  "website": "https://www.beeldenaanzee.nl/en",
+  "hours": {
+   "tue": "10:00 - 17:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00",
+   "sun": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-beelden-aan-zee",
+  "aliases": []
+ },
+ {
+  "id": "museum-bredius",
+  "name": "Museum Bredius",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Lange Vijverberg 14, 2513AC, Den Haag",
+  "website": "https://museumbredius.nl/",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-bredius",
+  "aliases": []
+ },
+ {
+  "id": "museum-of-literature",
+  "name": "Museum of Literature",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Pr Willem-Alexanderhof 5, 2595BE, Den Haag",
+  "website": "https://literatuurmuseum.nl/en",
+  "hours": {
+   "tue": "10:30 - 17:00",
+   "wed": "10:30 - 17:00",
+   "thu": "10:30 - 17:00",
+   "fri": "10:30 - 17:00",
+   "sat": "10:30 - 17:00",
+   "sun": "10:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-of-literature",
+  "aliases": []
+ },
+ {
+  "id": "museum-panorama-mesdag",
+  "name": "Museum Panorama Mesdag",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Zeestraat 65, 2518AA, Den Haag",
+  "website": "https://panorama-mesdag.nl/en/",
+  "hours": {
+   "tue": "10:00 - 17:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "10:00 - 17:00",
+   "sun": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-panorama-mesdag",
+  "aliases": []
+ },
+ {
+  "id": "museum-prinsenhof-delft",
+  "name": "Museum Prinsenhof Delft",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Sint Agathaplein 1, 2611HR, Delft",
+  "website": "https://www.museumprinsenhofdelft.nl/en",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-prinsenhof-delft",
+  "aliases": []
+ },
+ {
+  "id": "museum-rijswijk",
+  "name": "Museum Rijswijk",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Herenstraat 67, 2282BR, Rijswijk",
+  "website": "https://museumrijswijk.nl/english.php",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-rijswijk",
+  "aliases": []
+ },
+ {
+  "id": "museum-sophiahof-from-indie-to-now",
+  "name": "Museum Sophiahof - from Indië to now",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Sophialaan 10, 2514JR, Den Haag",
+  "website": null,
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-sophiahof-from-indie-to-now",
+  "aliases": []
+ },
+ {
+  "id": "museum-voorlinden",
+  "name": "Museum Voorlinden",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Buurtweg 90, 2244AG, Wassenaar",
+  "website": "https://www.voorlinden.nl/?lang=en",
+  "hours": {
+   "mon": "11:00 - 17:00",
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/museum-voorlinden",
+  "aliases": []
+ },
+ {
+  "id": "muzee-scheveningen",
+  "name": "Muzee Scheveningen",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Neptunusstraat 92, 2586GT, Den Haag",
+  "website": "https://www.muzeescheveningen.nl/en/home-english/",
+  "hours": {
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/muzee-scheveningen",
+  "aliases": []
+ },
+ {
+  "id": "nationaal-monument-oranjehotel",
+  "name": "Nationaal Monument Oranjehotel",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Van Alkemadelaan 1258, 2597BP, Den Haag",
+  "website": "https://www.oranjehotel.org/en/",
+  "hours": {
+   "tue": "10:30 - 17:00",
+   "wed": "10:30 - 17:00",
+   "thu": "10:30 - 17:00",
+   "fri": "10:30 - 17:00",
+   "sat": "10:30 - 17:00",
+   "sun": "10:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/nationaal-monument-oranjehotel",
+  "aliases": []
+ },
+ {
+  "id": "nationaal-videogame-museum",
+  "name": "Nationaal Videogame Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Theaterplein 11, 2711EK, Zoetermeer",
+  "website": "https://www.nationaalvideogamemuseum.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/nationaal-videogame-museum",
+  "aliases": []
+ },
+ {
+  "id": "national-archive",
+  "name": "National Archive",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Prins Willem-Alexanderhof 20, 2595BE, Den Haag",
+  "website": "https://www.nationaalarchief.nl/en",
+  "hours": {
+   "tue": "10:00 - 21:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/national-archive",
+  "aliases": []
+ },
+ {
+  "id": "nest",
+  "name": "Nest",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "De Constant Rebecqueplein 20-B, 2518RA, Den Haag",
+  "website": "https://www.nestruimte.nl/",
+  "hours": {
+   "thu": "12:00 - 19:00",
+   "fri": "12:00 - 19:00",
+   "sat": "13:00 - 20:00",
+   "sun": "13:00 - 18:00"
+  },
+  "hours_note": "Open during exhibitions.",
+  "hoogtij": "https://www.hoogtij.net/galerie/nest/",
+  "denhaag": "https://denhaag.com/en/nest",
+  "aliases": [
+   "NEST"
+  ]
+ },
+ {
+  "id": "nice-flaps",
+  "name": "Nice Flaps",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Weimarstraat 1E, 2562 GM, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/nice-flaps/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "nutshuis",
+  "name": "Nutshuis",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Riviervismarkt 5, 2513AM, Den Haag",
+  "website": "https://nutshuis.nl/en/",
+  "hours": {
+   "mon": "11:00 - 16:00",
+   "tue": "11:00 - 16:00",
+   "wed": "11:00 - 16:00",
+   "thu": "11:00 - 16:00",
+   "fri": "11:00 - 16:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/nutshuis",
+  "aliases": []
+ },
+ {
+  "id": "page-not-found",
+  "name": "Page Not Found",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Boekhorststraat 102-104, 2512CT, Den Haag",
+  "website": "https://page-not-found.nl/",
+  "hours": {
+   "wed": "13:00 - 18:00",
+   "thu": "13:00 - 18:00",
+   "fri": "13:00 - 18:00",
+   "sat": "13:00 - 18:00",
+   "sun": "13:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/page-not-found/",
+  "denhaag": "https://denhaag.com/en/page-not-found",
+  "aliases": []
+ },
+ {
+  "id": "paper-art-and-design",
+  "name": "Paper Art and Design",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Weimarstraat 56, 2562GZ, Den Haag",
+  "website": "https://paperartanddesign.nl/en/",
+  "hours": {
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/paper-art-and-design",
+  "aliases": []
+ },
+ {
+  "id": "parterretrap",
+  "name": "Parterretrap",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Kleine Veenkade 33, 2518 PJ, Den Haag",
+  "website": "https://parterretrap.nl",
+  "hours": {},
+  "hours_note": "Open during exhibitions (usually Hoogtij nights) and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/parterretrap/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "paulus-potter-s-house",
+  "name": "Paulus Potter´s house",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Dunne Bierkade 17, 2512BC, Den Haag",
+  "website": "https://buitenmuseum.com/en/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/paulus-potters-house",
+  "aliases": []
+ },
+ {
+  "id": "photomuseum-the-hague",
+  "name": "Photomuseum The Hague",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Stadhouderslaan 43, 2517HV, Den Haag",
+  "website": "https://www.fotomuseumdenhaag.nl/en",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/photomuseum-the-hague",
+  "aliases": []
+ },
+ {
+  "id": "plaats",
+  "name": "Plaats",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Plaats, 2513AE, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/plaats",
+  "aliases": []
+ },
+ {
+  "id": "project-2-0-gallery",
+  "name": "Project 2.0 / Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Noordeinde 57, 2514GC, Den Haag",
+  "website": "https://www.project20.nl/en/",
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/project-20-gallery",
+  "aliases": []
+ },
+ {
+  "id": "projektruimte-west-end",
+  "name": "Projektruimte WEST END",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Westeinde 58, 2512 HE, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/projektruimte-west-end/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "pulchri-studio",
+  "name": "Pulchri Studio",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Lange Voorhout 15, 2514EA, Den Haag",
+  "website": "https://www.pulchri.nl/nl/english/",
+  "hours": {
+   "tue": "12:00 - 17:00",
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/pulchri-studio",
+  "aliases": []
+ },
+ {
+  "id": "quartair",
+  "name": "Quartair",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Toussaintkade 55, 2513CL, Den Haag",
+  "website": "https://www.quartair.nl/",
+  "hours": {
+   "thu": "13:00 - 17:00",
+   "fri": "13:00 - 17:00",
+   "sat": "13:00 - 17:00",
+   "sun": "13:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/quartair",
+  "aliases": []
+ },
+ {
+  "id": "refunc",
+  "name": "Refunc",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Spui 229a, 2511 BP, Den Haag",
+  "website": "https://refunc.nl/",
+  "hours": {},
+  "hours_note": "Travelling art interventions; check their site for where they are.",
+  "hoogtij": "https://www.hoogtij.net/galerie/refunc/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "rijksmuseum-meermanno",
+  "name": "Rijksmuseum Meermanno",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Prinsessegracht 30, 2514AP, Den Haag",
+  "website": "https://www.huisvanhetboek.nl/en/",
+  "hours": {
+   "tue": "11:00 - 17:00",
+   "wed": "11:00 - 17:00",
+   "thu": "11:00 - 17:00",
+   "fri": "11:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/rijksmuseum-huis-van-het-boek/",
+  "denhaag": "https://denhaag.com/en/rijksmuseum-meermanno",
+  "aliases": [
+   "Huis van het Boek"
+  ]
+ },
+ {
+  "id": "royal-delft-museum",
+  "name": "Royal Delft Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": true,
+  "address": "Rotterdamseweg 196, 2628AR, Delft",
+  "website": "https://royaldelft.com/en/",
+  "hours": {
+   "mon": "09:30 - 17:00",
+   "tue": "09:30 - 17:00",
+   "wed": "09:30 - 17:00",
+   "thu": "09:30 - 17:00",
+   "fri": "09:30 - 17:00",
+   "sat": "09:30 - 17:00",
+   "sun": "09:30 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/royal-delft-museum",
+  "aliases": []
+ },
+ {
+  "id": "ruimtevaart",
+  "name": "Ruimtevaart",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Helena van Doeverenplantsoen 3 (plantsoen side), 2512 ZB, Den Haag",
+  "website": "http://www.stichting-ruimtevaart.nl/",
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/ruimtevaart/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "see-lab",
+  "name": "See Lab",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Duinstraat, 2584AW, Den Haag",
+  "website": "https://www.quartair.nl/",
+  "hours": {
+   "sat": "12:00 - 17:00",
+   "sun": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/see-lab",
+  "aliases": []
+ },
+ {
+  "id": "sinarts-gallery",
+  "name": "SinArts Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Boekhorststraat 12, 2512CR, Den Haag",
+  "website": "https://www.sinartsgallery.com/",
+  "hours": {
+   "thu": "13:00 - 18:00",
+   "fri": "13:00 - 18:00",
+   "sat": "13:00 - 18:00",
+   "sun": "13:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/sinarts-gallery",
+  "aliases": []
+ },
+ {
+  "id": "smelik-and-stokking",
+  "name": "Smelik & Stokking",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Noordeinde 101-150, 2514GP, Den Haag",
+  "website": "https://www.smelik-stokking.nl/",
+  "hours": {
+   "wed": "12:00 - 17:30",
+   "thu": "12:00 - 17:30",
+   "fri": "12:00 - 17:30",
+   "sat": "12:00 - 17:30",
+   "sun": "12:00 - 17:30"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/smelik-stokking",
+  "aliases": []
+ },
+ {
+  "id": "sophie-maree-gallery",
+  "name": "Sophie Maree Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Hellingweg 96 d, 2583WG, Den Haag",
+  "website": null,
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/sophie-maree-gallery",
+  "aliases": []
+ },
+ {
+  "id": "soundhouse",
+  "name": "SoundHouse",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "De Constant Rebecqueplein 20B, 2518 RA, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/soundhouse/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "speechless-artspace",
+  "name": "Speechless Artspace",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Elandstraat 40A, 2513 GT, Den Haag",
+  "website": null,
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/speechless-artspace/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "stroom-den-haag",
+  "name": "Stroom Den Haag",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Hogewal 1, 2514HA, Den Haag",
+  "website": "https://www.stroom.nl",
+  "hours": {
+   "wed": "12:00 - 17:00",
+   "thu": "12:00 - 17:00",
+   "fri": "12:00 - 17:00",
+   "sat": "12:00 - 17:00",
+   "sun": "12:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/stroom/",
+  "denhaag": "https://denhaag.com/en/stroom-den-haag",
+  "aliases": []
+ },
+ {
+  "id": "the-balcony",
+  "name": "The Balcony",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Nieuwe Molstraat 14-A2, 2512 BK, Den Haag",
+  "website": "https://thebalconythehague.com",
+  "hours": {},
+  "hours_note": "No regular hours: open during Hoogtij nights, openings and by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/the-balcony/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "the-buitenmuseum",
+  "name": "The Buitenmuseum",
+  "kinds": [
+   "museum",
+   "gallery"
+  ],
+  "art": true,
+  "address": "Dunne Bierkade 17, 2512BC, Den Haag",
+  "website": "https://www.buitenmuseum.info/nl",
+  "hours": {
+   "mon": "13:30 - 17:30",
+   "tue": "13:30 - 17:30",
+   "wed": "13:30 - 17:30",
+   "thu": "13:30 - 17:30",
+   "fri": "13:30 - 17:30",
+   "sat": "13:30 - 17:30",
+   "sun": "13:30 - 17:30"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/the-buitenmuseum",
+  "aliases": []
+ },
+ {
+  "id": "the-grey-space",
+  "name": "The Grey Space",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Paviljoensgracht 20, 2512BP, Den Haag",
+  "website": "https://thegreyspace.net/",
+  "hours": {},
+  "hours_note": "Mostly open for events (see Explore).",
+  "hoogtij": "https://www.hoogtij.net/galerie/the-grey-space/",
+  "denhaag": "https://denhaag.com/en/the-grey-space-in-the-middle",
+  "aliases": [
+   "The Grey Space in the Middle"
+  ]
+ },
+ {
+  "id": "the-hague-historical-museum",
+  "name": "The Hague Historical Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Korte Vijverberg 7, 2513AB, Den Haag",
+  "website": "https://www.haagshistorischmuseum.nl/en",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/the-hague-historical-museum",
+  "aliases": []
+ },
+ {
+  "id": "the-hague-public-transport-museum-tram-depot",
+  "name": "The Hague Public Transport Museum / Tram Depot",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Parallelweg 224, 2525NL, Den Haag",
+  "website": "https://hovm.nl/",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/the-hague-public-transport-museum-tram-depot",
+  "aliases": []
+ },
+ {
+  "id": "the-prison-gate-museum",
+  "name": "The Prison Gate Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Buitenhof 33, 2513AH, Den Haag",
+  "website": "https://www.gevangenpoort.nl/en",
+  "hours": {
+   "mon": "11:00 - 17:00",
+   "tue": "10:00 - 17:00",
+   "wed": "10:00 - 17:00",
+   "thu": "10:00 - 17:00",
+   "fri": "10:00 - 17:00",
+   "sat": "11:00 - 17:00",
+   "sun": "11:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/the-prison-gate-museum",
+  "aliases": []
+ },
+ {
+  "id": "the-royal-academy-of-art",
+  "name": "The Royal Academy of Art",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Prinsessegracht 4, 2514AN, Den Haag",
+  "website": "https://www.kabk.nl/en/",
+  "hours": {
+   "mon": "08:00 - 22:00",
+   "tue": "08:00 - 22:00",
+   "wed": "08:00 - 22:00",
+   "thu": "08:00 - 22:00",
+   "fri": "08:00 - 22:00",
+   "sat": "10:00 - 17:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/the-royal-academy-of-art",
+  "aliases": []
+ },
+ {
+  "id": "trixie",
+  "name": "TRIXIE",
+  "kinds": [
+   "artist-run"
+  ],
+  "art": true,
+  "address": "Scheldestraat 1-11, 2515TA, Den Haag",
+  "website": "http://www.trixiethehague.nl",
+  "hours": {},
+  "hours_note": "Hours unknown — check the website.",
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/trixie",
+  "aliases": []
+ },
+ {
+  "id": "van-buul-gallery",
+  "name": "Van Buul Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Denneweg 126, 2514 CL, Den Haag",
+  "website": "http://www.vanbuulgallery.com",
+  "hours": {
+   "thu": "12:00 - 18:00",
+   "fri": "12:00 - 18:00",
+   "sat": "12:00 - 18:00"
+  },
+  "hours_note": "Also by appointment.",
+  "hoogtij": "https://www.hoogtij.net/galerie/van-buul-gallery/",
+  "denhaag": null,
+  "aliases": []
+ },
+ {
+  "id": "west-den-haag-former-american-embassy",
+  "name": "West Den Haag former American Embassy",
+  "kinds": [
+   "museum",
+   "gallery"
+  ],
+  "art": true,
+  "address": "Lange Voorhout 102, 2514EJ, Den Haag",
+  "website": "http://www.westdenhaag.nl/",
+  "hours": {
+   "wed": "12:00 - 18:00",
+   "thu": "12:00 - 21:00",
+   "fri": "12:00 - 18:00",
+   "sat": "12:00 - 18:00",
+   "sun": "12:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/west-den-haag-former-american-embassy",
+  "aliases": []
+ },
+ {
+  "id": "west-testforum",
+  "name": "West Testforum",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Spui 130, 2511DG, Den Haag",
+  "website": "https://www.westdenhaag.nl",
+  "hours": {
+   "wed": "12:00 - 18:00",
+   "thu": "12:00 - 18:00",
+   "fri": "12:00 - 18:00",
+   "sat": "12:00 - 18:00",
+   "sun": "12:00 - 18:00"
+  },
+  "hours_note": null,
+  "hoogtij": "https://www.hoogtij.net/galerie/west-denhaag/",
+  "denhaag": "https://denhaag.com/en/testforum",
+  "aliases": [
+   "Testforum",
+   "West Den Haag Testforum"
+  ]
+ },
+ {
+  "id": "wtc-the-hague-art-gallery",
+  "name": "WTC The Hague Art Gallery",
+  "kinds": [
+   "gallery"
+  ],
+  "art": true,
+  "address": "Prinses Beatrixlaan 582, 2995BM, Den Haag",
+  "website": "https://artthehague.nl/engels/",
+  "hours": {
+   "mon": "08:00 - 21:00",
+   "tue": "08:00 - 21:00",
+   "wed": "08:00 - 21:00",
+   "thu": "08:00 - 21:00",
+   "fri": "08:00 - 21:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/wtc-the-hague-art-gallery",
+  "aliases": []
+ },
+ {
+  "id": "yi-jun-peace-museum",
+  "name": "Yi Jun Peace Museum",
+  "kinds": [
+   "museum"
+  ],
+  "art": false,
+  "address": "Wagenstraat 124a, 2512BA, Den Haag",
+  "website": null,
+  "hours": {
+   "mon": "10:30 - 17:30",
+   "tue": "10:30 - 17:30",
+   "wed": "10:30 - 17:30",
+   "thu": "10:30 - 17:30",
+   "fri": "10:30 - 17:30",
+   "sat": "11:00 - 16:00"
+  },
+  "hours_note": null,
+  "hoogtij": null,
+  "denhaag": "https://denhaag.com/en/yi-jun-peace-museum",
+  "aliases": []
+ }
+]

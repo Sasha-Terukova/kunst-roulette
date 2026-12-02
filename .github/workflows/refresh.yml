@@ -1,0 +1,36 @@
+name: Refresh events
+
+on:
+  schedule:
+    - cron: "17 4 * * *"   # every day ~05:17 Amsterdam (winter time)
+  workflow_dispatch: {}      # "Run workflow" button in the Actions tab
+  push:
+    branches: [main]
+    paths-ignore: ["data/events.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r scraper/requirements.txt
+      - name: Scrape
+        run: python scraper/scrape.py
+      - name: Commit if changed
+        run: |
+          git config user.name "events-bot"
+          git config user.email "events-bot@users.noreply.github.com"
+          git add data/events.json
+          git diff --cached --quiet || git commit -m "Refresh events $(date -u +%F)"
+          git push
