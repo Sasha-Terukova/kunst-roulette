@@ -4,6 +4,7 @@
 const DAYS = ["sun", "mon", "tue", "wed", "thu", "fri", "sat"];
 const WEEK_GOAL = 3;
 const KIND_LABEL = { museum: "Museums", gallery: "Galleries", "artist-run": "Artist-run" };
+const KIND_SINGULAR = { museum: "Museum", gallery: "Gallery", "artist-run": "Artist-run space" };
 const TYPE_LABEL = {
   opening: "Opening", lecture: "Talk / lecture", performance: "Performance", screening: "Screening",
   music: "Music", workshop: "Workshop", tour: "Tour", event: "Event", exhibition: "Exhibition",
@@ -224,7 +225,7 @@ function renderResult(v, until, when) {
 
   $("#randResult").innerHTML = `
     <article class="card result">
-      <div class="eyebrow">${(v.kinds || []).map((k) => esc(KIND_LABEL[k]?.replace(/s$/, "") || k)).join(" · ")}${visited ? ` · <span class="visited-tag">visited ${visited}×</span>` : ""}</div>
+      <div class="eyebrow">${(v.kinds || []).map((k) => esc(KIND_SINGULAR[k] || k)).join(" · ")}${visited ? ` · <span class="visited-tag">visited ${visited}×</span>` : ""}</div>
       <h2>${esc(v.name)}</h2>
       <div class="addr">${esc(v.address || "")}</div>
       <div class="open-badge ${left < 60 ? "soon" : ""}">Open until ${fromMin(until)}${isNow ? ` — ${leftTxt.trim()} left` : ""}</div>
