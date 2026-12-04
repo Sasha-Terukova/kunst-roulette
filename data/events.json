@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T18:09:48+00:00",
+ "generated": "2026-12-04T05:19:35+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -574,36 +574,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "691783be7338",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "SYML & Metropole Orkest",
-   "type": "music",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "19:45",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/syml-metropole-orkest-uitverkocht-f73h",
-   "price": null,
-   "description": "SYML & Metropole Orkest - Uitverkocht Indiepop in symfonische gloed wo 2 dec / 19:45 Danstheater Pop Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen wo 2 dec ’26 19:45 Uitverkocht",
-   "source": "venue agenda"
-  },
-  {
-   "id": "8b4aeb5ab94a",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Social Dance: Forró",
-   "type": "performance",
-   "start": "2026-12-02",
-   "end": "2026-12-02",
-   "time": "19:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/social-dance-forro-md57",
-   "price": null,
-   "description": "Social Dance: Forró Ontdek Forró met Forró Den Haag wo 2 dec - wo 1 dec om 19:00 Kunstenplein Open Amare Brasil & Luso wo 2 dec ’26 - wo 1 dec ’27 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
    "id": "befbd90f9c9d",
    "venue_id": "children-s-book-museum",
    "venue_name": "Children's Book Museum",
@@ -664,21 +634,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "68eb27098e2e",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "But What About Sessions",
-   "type": "event",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/but-what-about-sessions-6/",
-   "price": null,
-   "description": "Thu 3 Dec Hosted by But What About But What About Sessions Join But What About Sessions for an intimate evening of music, experimentation, and good company",
-   "source": "venue agenda"
-  },
-  {
    "id": "8db17861a55b",
    "venue_id": "museum-voorlinden",
    "venue_name": "Museum Voorlinden",
@@ -707,21 +662,6 @@
    "price": "€0,00 - 22,00",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "796a726190eb",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Dao Lu - Fire Dragon Den Haag",
-   "type": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-17",
-   "time": "12:30",
-   "one_off": false,
-   "url": "https://www.amare.nl/nl/agenda/dao-lu-fire-dragon-den-haag-jgtl",
-   "price": null,
-   "description": "Dao Lu - Fire Dragon Den Haag Elke donderdag / 12:30 do 3 dec - do 17 dec om 12:30 Open Amare do 3 dec ’26 - do 17 dec ’26 Data & tijden Data & tijden",
-   "source": "venue agenda"
   },
   {
    "id": "8b5d6d66125f",
@@ -945,21 +885,6 @@
    "one_off": false,
    "url": "https://denhaag.com/en/calendar/masterpiece-view-on-the-hague-jan-van-goyen-1650-1651",
    "price": "Free",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "34115fabc1b1",
-   "venue_id": "mauritshuis",
-   "venue_name": "Mauritshuis",
-   "title": "Maurits& Caro",
-   "type": "event",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "19:00-23:00",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/maurits-caro",
-   "price": "€15,00",
    "description": null,
    "source": "denhaag.com snapshot"
   },
@@ -1189,36 +1114,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "2087f145d519",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Social Dance: Bachata",
-   "type": "performance",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": "19:00-23:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/social-dance-bachata-nrxs",
-   "price": null,
-   "description": "Social Dance: Bachata Ontdek Bachata met Nextleveldance do 3 dec / 19:00 - 23:00 Kunstenplein Open Amare do 3 dec ’26 19:00 - 23:00 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
-   "id": "87f176e666cb",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "Test Grounds",
-   "type": "event",
-   "start": "2026-12-03",
-   "end": "2026-12-03",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/test-grounds-13/",
-   "price": null,
-   "description": "Thu 3 Dec Presented by The Grey Space Test Grounds A monthly walk-in for creative makers with ideas still in progress",
-   "source": "venue agenda"
-  },
-  {
    "id": "3a16fa1f10ea",
    "venue_id": "louwman-museum",
    "venue_name": "Louwman Museum",
@@ -1290,7 +1185,7 @@
    "one_off": true,
    "url": "https://www.amare.nl/nl/agenda/berlioz-symphonie-fantastique-8gx6",
    "price": null,
-   "description": "Berlioz’ Symphonie fantastique Residentie Orkest vr 4 dec / 20:15 Concertzaal Klassieke muziek No Dutch required Piano/Orgel Symfonisch Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Toprang Normaal Uitverkocht 1e Rang Normaal Uitverkocht Jongeren t/m 29 jaar of student (neem ID of studentenkaart mee) Uitverkocht 2e Rang Normaal € 49,00 Jongeren t/m 29",
+   "description": "Berlioz’ Symphonie fantastique Residentie Orkest vr 4 dec / 20:15 Concertzaal Klassieke muziek No Dutch required Piano/Orgel Symfonisch Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Toprang Normaal Uitverkocht 1e Rang Normaal Uitverkocht Jongeren t/m 29 jaar of student (neem ID of studentenkaart mee) Uitverkocht 2e Rang Normaal Uitverkocht Jongeren t/m",
    "source": "venue agenda"
   },
   {
@@ -1410,7 +1305,7 @@
    "one_off": true,
    "url": "https://www.amare.nl/nl/agenda/ben-van-gelder-kwintet-4mls",
    "price": null,
-   "description": "Ben van Gelder kwintet The Whole Wide World is Round New Tide Presents za 5 dec / 20:00 Amare Studio Jazz Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Vrije plaatskeuze Normaal € 24,00 Jongeren t/m 29 jaar of student (neem ID of studentenkaart mee) € 15,00 € 24,00 za 5 dec ’26 20:00 Tickets",
+   "description": "Ben van Gelder kwintet The Whole Wide World is Round New Tide Presents za 5 dec / 20:00 Amare Studio Jazz Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Vrije plaatskeuze Normaal € 24,00 Jongeren t/m 29 jaar of student (neem ID of studentenkaart mee) € 15,00 € 24,00 za 5 dec ’26 20:00 Laatste kaarten",
    "source": "venue agenda"
   },
   {
@@ -1504,6 +1399,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "c06f4bbad1b0",
+   "venue_id": "the-grey-space",
+   "venue_name": "The Grey Space",
+   "title": "Workshop Market",
+   "type": "workshop",
+   "start": "2026-12-05",
+   "end": "2026-12-05",
+   "time": null,
+   "one_off": true,
+   "url": "https://thegreyspace.net/program/state_of_-data-workshop-market/",
+   "price": null,
+   "description": "Sat 5 Dec Presented by The Grey Space Workshop Market Explore the ideas and creative processes behind our most recent exhibition",
+   "source": "venue agenda"
+  },
+  {
    "id": "ffcea0b42d58",
    "venue_id": "amare",
    "venue_name": "Amare",
@@ -1532,6 +1442,21 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
+  },
+  {
+   "id": "d3ea6c1dbd88",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "DeWolff - Full Moon Ritual",
+   "type": "music",
+   "start": "2026-12-06",
+   "end": "2026-12-06",
+   "time": "20:15",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/dewolff-full-moon-ritual-nrkc",
+   "price": null,
+   "description": "DeWolff - Full Moon Ritual zo 6 dec / 20:15 Concertzaal Pop Amare Friends korting Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Toprang Normaal € 49,00 1e Rang Normaal € 44,00 2e Rang Normaal € 39,00 Vanaf € 39,00 zo 6 dec ’26 20:15 Tickets",
+   "source": "venue agenda"
   },
   {
    "id": "d66bc02c6e20",
@@ -1624,6 +1549,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "7769ae8b370f",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "Hoe weerbaar is ons erfgoed? De rol van het internationaal recht",
+   "type": "event",
+   "start": "2026-12-07",
+   "end": "2026-12-07",
+   "time": "17:00-18:15",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/hoe-weerbaar-is-ons-erfgoed-de-rol-van-het-internationaal-recht-zvzc",
+   "price": null,
+   "description": "Hoe weerbaar is ons erfgoed? De rol van het internationaal recht Actualiteitencollege met dr. Sophie Starrenburg ma 7 dec / 17:00 - 18:15 Tribunetrap Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen ma 7 dec ’26 17:00 - 18:15 Vrije inloop",
+   "source": "venue agenda"
+  },
+  {
    "id": "6b1cef0848f2",
    "venue_id": "museum-voorlinden",
    "venue_name": "Museum Voorlinden",
@@ -1684,6 +1624,36 @@
    "source": "venue agenda"
   },
   {
+   "id": "1b727a6dcccf",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "Haagse Open Mic",
+   "type": "event",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "time": "19:00-21:30",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/haagse-open-mic-ryzt",
+   "price": null,
+   "description": "Haagse Open Mic Dé open mic van Den Haag voor liedschrijvers, dichters, spoken word, rap en meer. Elke 2e dinsdag van de maand! di 8 dec / 19:00 - 21:30 Kunstenplein Open Amare di 8 dec ’26 19:00 - 21:30 Data & tijden Data & tijden",
+   "source": "venue agenda"
+  },
+  {
+   "id": "6a88b9b8685c",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "Latin voor ouderen",
+   "type": "event",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "time": "10:00",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/latin-voor-ouderen-t7sg",
+   "price": null,
+   "description": "Latin voor ouderen Oye Salsa: Meike Portegies & Geno Marchena di 8 dec en di 22 dec om 10:00 Kunstenplein Open Amare di 8 dec ’26 en di 22 dec ’26 Data & tijden Data & tijden",
+   "source": "venue agenda"
+  },
+  {
    "id": "63e6f0f47d77",
    "venue_id": "escher-in-the-palace",
    "venue_name": "Escher in the Palace",
@@ -1725,7 +1695,7 @@
    "one_off": true,
    "url": "https://www.beeldenaanzee.nl/en/events/after-hours-x-christmas-edition",
    "price": null,
-   "description": "After Hours 11 December 2026 18:00 Beleef museum Beelden aan Zee in warme kerstsferen tijdens de After Hours X Christmas Edition op vrijdag 11 december. Read article",
+   "description": "After Hours 11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
    "source": "venue agenda"
   },
   {
@@ -1740,7 +1710,7 @@
    "one_off": true,
    "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
    "price": null,
-   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. After Hours 11 December 2026 18:00 After Hours X Christmas Edition Beleef museum Beelden aan Zee in warme kerstsferen tijdens de After Hours X Christmas Edition op vrijdag 11 december. Exhibition 20 December 2026 10:30 Masterclass Boetseren Ontdek in deze masterclass hoe je, geïnspireerd door A",
+   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. After Hours 11 December 2026 18:00 After Hours X Christmas On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Exhib",
    "source": "venue agenda"
   },
   {
