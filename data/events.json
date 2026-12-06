@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:27:19+00:00",
+ "generated": "2026-12-06T13:36:10+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1174,51 +1174,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "427e37b9fc13",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Ben van Gelder kwintet",
-   "type": "music",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/ben-van-gelder-kwintet-4mls",
-   "price": null,
-   "description": "Ben van Gelder kwintet The Whole Wide World is Round New Tide Presents za 5 dec / 20:00 Amare Studio Jazz Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen za 5 dec ’26 20:00 Uitverkocht",
-   "source": "venue agenda"
-  },
-  {
-   "id": "1d9505b90221",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "Dinner Session",
-   "type": "event",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "16:00-19:00",
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/dinner-session/",
-   "price": "€16,00",
-   "description": "Sat 5 Dec Presented by The Grey Space Dinner Session A shared plant-based supper club by Second Helpings",
-   "source": "venue agenda"
-  },
-  {
-   "id": "2c8b27fa4e6c",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Farhad Darya",
-   "type": "event",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "20:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/farhad-darya-51dz",
-   "price": null,
-   "description": "Farhad Darya Europe Tour 2027 za 5 dec / 20:00 Danstheater Global Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen za 5 dec ’26 20:00 Uitverkocht",
-   "source": "venue agenda"
-  },
-  {
    "id": "8abc428149a3",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1234,21 +1189,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "ced0608e3300",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "SEXIIMUNDO",
-   "type": "event",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": "21:00-02:00",
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/sexiimundo/",
-   "price": "€17,50 - 19,00",
-   "description": "Sat 5 Dec Hosted by SEXIIMUNDO SEXIIMUNDO A sweaty, sexy club night of global sounds and movement",
-   "source": "venue agenda"
-  },
-  {
    "id": "6bbf88ebe526",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1261,21 +1201,6 @@
    "url": "https://www.pulchri.nl/nl/tentoonstellingen/urs-pfannenmller-sporen/",
    "price": "Free",
    "description": "Urs Pfannenmüller - Sporen 05-12-2026 t/m 05-01-2027",
-   "source": "venue agenda"
-  },
-  {
-   "id": "c06f4bbad1b0",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "Workshop Market",
-   "type": "workshop",
-   "start": "2026-12-05",
-   "end": "2026-12-05",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/state_of_-data-workshop-market/",
-   "price": null,
-   "description": "Sat 5 Dec Presented by The Grey Space Workshop Market Explore the ideas and creative processes behind our most recent exhibition",
    "source": "venue agenda"
   },
   {
@@ -1711,6 +1636,36 @@
    "url": "https://thegreyspace.net/program/the-sand-party-returns-life-after-the-warm-up-ii/",
    "price": "€15,00 - 30,00",
    "description": "Fri 11 Dec Hosted by Royal Surfclub THE SAND PARTY RETURNS: LIFE AFTER THE WARM UP II Ten tons of sand will transform the basement of The Grey Space into a temporary indoor coastline",
+   "source": "venue agenda"
+  },
+  {
+   "id": "2ed0e5b13bc7",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "Afrikaanse Kerstmarkt",
+   "type": "event",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "12:00-18:00",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/afrikaanse-kerstmarkt-7l1g",
+   "price": null,
+   "description": "Afrikaanse Kerstmarkt Het geluk van de kerstperiode delen za 12 dec / 12:00 - 18:00 Kunstenplein Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen za 12 dec ’26 12:00 - 18:00 Vrije inloop",
+   "source": "venue agenda"
+  },
+  {
+   "id": "1458de72285a",
+   "venue_id": "amare",
+   "venue_name": "Amare",
+   "title": "Amare Rondleidingen (Engelstalig)",
+   "type": "tour",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": "11:30-12:45",
+   "one_off": true,
+   "url": "https://www.amare.nl/nl/agenda/amare-rondleiding-tsnt",
+   "price": null,
+   "description": "Amare Rondleidingen (Engelstalig) Rondleidingen in het Engels za 12 dec / 11:30 - 12:45 Tribunetrap No Dutch required € 10,00 za 12 dec ’26 11:30 - 12:45 Data & tijden Data & tijden",
    "source": "venue agenda"
   },
   {
