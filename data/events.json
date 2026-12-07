@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T13:36:10+00:00",
+ "generated": "2026-12-07T15:30:00+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -424,21 +424,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "392f2fb8a448",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "State_of_- María Pérez, Severi Aaltonen, Matthijs van den Berg, Haeun Na, Luca Oosterloo",
-   "type": "exhibition",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.hoogtij.net/galerie/the-grey-space/",
-   "price": null,
-   "description": "Data speelt een steeds grotere rol in hoe we de wereld ervaren, begrijpen en vormgeven. Van algoritmes die bepalen welke informatie we te zien krijgen tot systemen die invloed hebben op beleid en ons dagelijks leven: data lijkt objectief, maar is altijd verbonden aan menselijke keuzes, verlangens en machtsstructuren. In State_of_ onderzoeken vijf kunstenaars onze relatie tot data en de systemen di",
-   "source": "hoogtij"
-  },
-  {
    "id": "9898012188ac",
    "venue_id": "billytown",
    "venue_name": "Billytown",
@@ -467,21 +452,6 @@
    "price": null,
    "description": "Current exhibition Stotteren is toveren 27.11.26–09.01.27 Past exhibition Where the Water Returns to Stillness 25.09.26–08.11.26 Billytown is an artist-run-gallery located in the centre of The Hague (NL). Billytown organises five to six exhibitions per year, inviting not only national and international, young and established artists, but also curators and writers. It functions as a platform to mee",
    "source": "venue agenda"
-  },
-  {
-   "id": "e2b39680d9fc",
-   "venue_id": "speechless-artspace",
-   "venue_name": "Speechless Artspace",
-   "title": "TOUCHING STRANGERS - Aga Rymuszka, Erika Peucelle & Ines Kukrić",
-   "type": "exhibition",
-   "start": "2026-11-27",
-   "end": "2026-12-06",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.hoogtij.net/galerie/speechless-artspace/",
-   "price": null,
-   "description": "TOUCHING STRANGERS toont nieuw werk van drie jonge eigenzinnige talentvolle kunstenaars: Aga Rymuszka, Erika Peucelle & Ines Kukrić. Drie schilders, ex-KABK, die zich ieder op een radicaal eigen manier verhouden tot de vluchtige werkelijkheid: figuratief, observerend, intiem als een dierbare herinnering, theatraal als in een koortsdroom, een geschilderd moment waarin de wonderlijke schoonheid van ",
-   "source": "hoogtij"
   },
   {
    "id": "67e7e54dc77c",
@@ -521,11 +491,11 @@
    "type": "exhibition",
    "start": "2026-12-02",
    "end": "2026-12-27",
-   "time": "16:00",
+   "time": null,
    "one_off": false,
    "url": "https://haagsekunstkring.nl/activiteiten/4-nu/",
    "price": null,
-   "description": "4 Nu 2 december - 27 december 2026 / Opening zondag 6 december 16.00 uur (geen openingen op zaterdag ivm 5 dec) Annemarie Spijkerman, toont hoe het tekenen terrein heeft gewonnen op het schilderen. De Haagse etser Wim Bettenhausen exposeert met een selectie van zijn werk, zowel schilderijen als etsen. Beeldhouwer Wieke Terpstra toont ruimtelijk werk van staal. De schilderijen van de veelzijdig",
+   "description": "4 Nu 2 december - 27 december 2026 Annemarie Spijkerman, toont hoe het tekenen terrein heeft gewonnen op het schilderen. De Haagse etser Wim Bettenhausen exposeert met een selectie van zijn werk, zowel schilderijen als etsen. Beeldhouwer Wieke Terpstra toont ruimtelijk werk van staal. De schilderijen van de veelzijdige kunstenaar Louis de Leeuwe tonen veelal abstract werk met hier en daar figurat",
    "source": "venue agenda"
   },
   {
@@ -551,11 +521,11 @@
    "type": "exhibition",
    "start": "2026-12-02",
    "end": "2026-12-27",
-   "time": "15:30",
+   "time": null,
    "one_off": false,
    "url": "https://haagsekunstkring.nl/activiteiten/duo-expositie-van-theo-overgaauw-en-susanne-van-der-kleij/",
    "price": null,
-   "description": "Duo expositie van Theo Overgaauw en Susanne van der Kleij 2 december - 27 december / opening op zondag 6 december 15.30 uur (geen openingen op zaterdag ivm 5 dec) Duo expositie met werk van Theo Overgaauw en Susanne van der Kleij Lees meer",
+   "description": "Duo expositie van Theo Overgaauw en Susanne van der Kleij 2 december - 27 december Duo expositie met werk van Theo Overgaauw en Susanne van der Kleij Lees meer",
    "source": "venue agenda"
   },
   {
@@ -1204,21 +1174,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "ffcea0b42d58",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "African Living Room Sessions",
-   "type": "event",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "16:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/african-living-room-sessions-j424",
-   "price": null,
-   "description": "African Living Room Sessions The Hague African Festival x Amare zo 6 dec / 16:00 Conservatoriumzaal Global Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Vrije plaatskeuze Normaal € 15,00 Jongeren t/m 29 jaar of student (neem ID of studentenkaart mee) € 15,00 € 15,00 zo 6 dec ’26 16:00 Tickets",
-   "source": "venue agenda"
-  },
-  {
    "id": "339d47002a6e",
    "venue_id": "escher-in-the-palace",
    "venue_name": "Escher in the Palace",
@@ -1232,21 +1187,6 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "d3ea6c1dbd88",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "DeWolff - Full Moon Ritual",
-   "type": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "20:15",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/dewolff-full-moon-ritual-nrkc",
-   "price": null,
-   "description": "DeWolff - Full Moon Ritual zo 6 dec / 20:15 Concertzaal Pop Amare Friends korting Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen Toprang Normaal € 49,00 1e Rang Normaal € 44,00 2e Rang Normaal € 39,00 Vanaf € 39,00 zo 6 dec ’26 20:15 Tickets",
-   "source": "venue agenda"
   },
   {
    "id": "d66bc02c6e20",
@@ -1264,36 +1204,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "6fddcf663426",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Just Graduated: Marco Bernardi en Katrina Kabineca",
-   "type": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "15:00-17:30",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/just-graduated-marco-bernardi-en-katrina-kabineca-tsn1",
-   "price": null,
-   "description": "Just Graduated: Marco Bernardi en Katrina Kabineca Jazz em Brasse zo 6 dec / 15:00 - 17:30 Kunstenplein Jazz Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen zo 6 dec ’26 15:00 - 17:30 Vrije inloop",
-   "source": "venue agenda"
-  },
-  {
-   "id": "384a88f0c774",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "Linkse Hobbies Haagse Popweek",
-   "type": "music",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/linkse-hobbies-haagse-popweek/",
-   "price": null,
-   "description": "Sun 6 Dec Hosted by STIP. Linkse Hobbies Haagse Popweek Come meet other artists, watch live music and of course eat good soup",
-   "source": "venue agenda"
-  },
-  {
    "id": "ee40b2794c6c",
    "venue_id": "mauritshuis",
    "venue_name": "Mauritshuis",
@@ -1307,51 +1217,6 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "bcb44c0ef13f",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Opening: 4 Nu",
-   "type": "opening",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "16:00",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/4-nu/",
-   "price": null,
-   "description": "4 Nu 2 december - 27 december 2026 / Opening zondag 6 december 16.00 uur (geen openingen op zaterdag ivm 5 dec) Annemarie Spijkerman",
-   "source": "venue agenda"
-  },
-  {
-   "id": "6adaccc33121",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Opening: Duo expositie van Theo Overgaauw en Susanne van der Kleij",
-   "type": "opening",
-   "start": "2026-12-06",
-   "end": "2026-12-06",
-   "time": "15:30",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/duo-expositie-van-theo-overgaauw-en-susanne-van-der-kleij/",
-   "price": null,
-   "description": "n der Kleij 2 december - 27 december / opening op zondag 6 december 15.30 uur (geen openingen op zaterdag ivm 5 dec) Duo expositie",
-   "source": "venue agenda"
-  },
-  {
-   "id": "7769ae8b370f",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Hoe weerbaar is ons erfgoed? De rol van het internationaal recht",
-   "type": "event",
-   "start": "2026-12-07",
-   "end": "2026-12-07",
-   "time": "17:00-18:15",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/hoe-weerbaar-is-ons-erfgoed-de-rol-van-het-internationaal-recht-zvzc",
-   "price": null,
-   "description": "Hoe weerbaar is ons erfgoed? De rol van het internationaal recht Actualiteitencollege met dr. Sophie Starrenburg ma 7 dec / 17:00 - 18:15 Tribunetrap Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen ma 7 dec ’26 17:00 - 18:15 Vrije inloop",
-   "source": "venue agenda"
   },
   {
    "id": "6b1cef0848f2",
@@ -1414,36 +1279,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "1b727a6dcccf",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Haagse Open Mic",
-   "type": "event",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "19:00-21:30",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/haagse-open-mic-ryzt",
-   "price": null,
-   "description": "Haagse Open Mic Dé open mic van Den Haag voor liedschrijvers, dichters, spoken word, rap en meer. Elke 2e dinsdag van de maand! di 8 dec / 19:00 - 21:30 Kunstenplein Open Amare di 8 dec ’26 19:00 - 21:30 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
-   "id": "6a88b9b8685c",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Latin voor ouderen",
-   "type": "event",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": "10:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/latin-voor-ouderen-t7sg",
-   "price": null,
-   "description": "Latin voor ouderen Oye Salsa: Meike Portegies & Geno Marchena di 8 dec en di 22 dec om 10:00 Kunstenplein Open Amare di 8 dec ’26 en di 22 dec ’26 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
    "id": "63e6f0f47d77",
    "venue_id": "escher-in-the-palace",
    "venue_name": "Escher in the Palace",
@@ -1474,66 +1309,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "9f4363f75fe6",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Yotecha: Techno Yoga",
-   "type": "event",
-   "start": "2026-12-09",
-   "end": "2026-12-09",
-   "time": "19:00-20:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/yotecha-techno-yoga-j4bt",
-   "price": null,
-   "description": "Yotecha: Techno Yoga high on energy / relaxed mind wo 9 dec / 19:00 - 20:00 Open Amare wo 9 dec ’26 19:00 - 20:00 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
-   "id": "e688d27a4b2f",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Dao Lu - Fire Dragon Den Haag",
-   "type": "event",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "12:30",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/dao-lu-fire-dragon-den-haag-jgtl",
-   "price": null,
-   "description": "Dao Lu - Fire Dragon Den Haag Elke donderdag / 12:30 do 10 dec en do 17 dec om 12:30 Open Amare do 10 dec ’26 en do 17 dec ’26 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
-   "id": "2edb99ed242a",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Out of the stillness",
-   "type": "exhibition",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.amare.nl/nl/agenda/out-of-the-stillness-9cpl",
-   "price": null,
-   "description": "Out of the stillness NDT 1 do 10 dec - zo 13 dec Danstheater Dans No Dutch required Vanaf € 27,50 do 10 dec ’26 - zo 13 dec ’26 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
-   "id": "cbd00c1f867a",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Social Dance: Brazilian Zouk",
-   "type": "performance",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "time": "19:30-23:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/social-dance-brazilian-zouk-zw16",
-   "price": null,
-   "description": "Social Dance: Brazilian Zouk Ontdek Brazilian Zouk met Latin The Hague do 10 dec / 19:30 - 23:00 Kunstenplein Open Amare do 10 dec ’26 19:30 - 23:00 Data & tijden Data & tijden",
-   "source": "venue agenda"
-  },
-  {
    "id": "27d70dec82eb",
    "venue_id": "museum-beelden-aan-zee",
    "venue_name": "Museum Beelden aan Zee",
@@ -1545,37 +1320,7 @@
    "one_off": true,
    "url": "https://www.beeldenaanzee.nl/en/events/after-hours-x-christmas-edition",
    "price": null,
-   "description": "After Hours 11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
-   "source": "venue agenda"
-  },
-  {
-   "id": "bf128c366b63",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Feestdagen op een brandende planeet",
-   "type": "event",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "19:30-21:55",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/feestdagen-op-een-brandende-planeet-shsw",
-   "price": null,
-   "description": "Feestdagen op een brandende planeet Sta jij ook in de uitverkoop? vr 11 dec / 19:30 - 21:55 Tribunetrap Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen vr 11 dec ’26 19:30 - 21:55 Vrije inloop",
-   "source": "venue agenda"
-  },
-  {
-   "id": "ac9074da9dcc",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Kerst met Mahler 3",
-   "type": "music",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": null,
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/kerst-met-mahler-3-bqyg",
-   "price": null,
-   "description": "Kerst met Mahler 3 Residentie Orkest vr 11 dec en zo 13 dec Concertzaal Klassieke muziek Koor No Dutch required Symfonisch Vanaf € 30,00 vr 11 dec ’26 en zo 13 dec ’26 Data & tijden Data & tijden",
+   "description": "11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
    "source": "venue agenda"
   },
   {
@@ -1605,7 +1350,7 @@
    "one_off": true,
    "url": "https://www.nestruimte.nl/events/opening-scruffy-lesbian-art?year=2026&month=12",
    "price": null,
-   "description": "Opening Scruffy Lesbian Art and Likeminded Spirits Opening Gratis toegang 11 dec 2026 , 20 : 00 – 11 dec 2026 , 23 : 00 Deze maand",
+   "description": "Opening Scruffy Lesbian Art and Likeminded Spirits Opening Gratis toegang 11 dec 2026 , 20 : 00 – 11 dec 2026 , 23 : 00 Deze week",
    "source": "venue agenda"
   },
   {
@@ -1620,7 +1365,7 @@
    "one_off": false,
    "url": "https://www.nestruimte.nl/exhibitions/scruffy-lesbian-art-and-likeminded-spirits",
    "price": null,
-   "description": "Scruffy Lesbian Art and Likeminded Spirits 11 december 2026 – 21 februari 2027 Deze maand",
+   "description": "Scruffy Lesbian Art and Likeminded Spirits 11 december 2026 – 21 februari 2027 Deze week",
    "source": "venue agenda"
   },
   {
@@ -1636,36 +1381,6 @@
    "url": "https://thegreyspace.net/program/the-sand-party-returns-life-after-the-warm-up-ii/",
    "price": "€15,00 - 30,00",
    "description": "Fri 11 Dec Hosted by Royal Surfclub THE SAND PARTY RETURNS: LIFE AFTER THE WARM UP II Ten tons of sand will transform the basement of The Grey Space into a temporary indoor coastline",
-   "source": "venue agenda"
-  },
-  {
-   "id": "2ed0e5b13bc7",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Afrikaanse Kerstmarkt",
-   "type": "event",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "12:00-18:00",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/afrikaanse-kerstmarkt-7l1g",
-   "price": null,
-   "description": "Afrikaanse Kerstmarkt Het geluk van de kerstperiode delen za 12 dec / 12:00 - 18:00 Kunstenplein Open Amare Ga naar wenslijstje Meld je aan om dit aan je wenslijstje toe te voegen za 12 dec ’26 12:00 - 18:00 Vrije inloop",
-   "source": "venue agenda"
-  },
-  {
-   "id": "1458de72285a",
-   "venue_id": "amare",
-   "venue_name": "Amare",
-   "title": "Amare Rondleidingen (Engelstalig)",
-   "type": "tour",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "11:30-12:45",
-   "one_off": true,
-   "url": "https://www.amare.nl/nl/agenda/amare-rondleiding-tsnt",
-   "price": null,
-   "description": "Amare Rondleidingen (Engelstalig) Rondleidingen in het Engels za 12 dec / 11:30 - 12:45 Tribunetrap No Dutch required € 10,00 za 12 dec ’26 11:30 - 12:45 Data & tijden Data & tijden",
    "source": "venue agenda"
   },
   {
@@ -1697,6 +1412,21 @@
    "price": "€8,00 - 14,50",
    "description": null,
    "source": "denhaag.com snapshot"
+  },
+  {
+   "id": "4fdadc118612",
+   "venue_id": "page-not-found",
+   "venue_name": "Page Not Found",
+   "title": "FLOWER WORKSHOP — by Shiang Shiang Chung",
+   "type": "workshop",
+   "start": "2026-12-12",
+   "end": "2026-12-12",
+   "time": null,
+   "one_off": true,
+   "url": "https://page-not-found.nl/2026/12/07/flower-workshop-by-shiang-shiang-chung/",
+   "price": null,
+   "description": "12/12/2026 FLOWER WORKSHOP — by Shiang Shiang Chung",
+   "source": "venue agenda"
   },
   {
    "id": "b87867490715",
