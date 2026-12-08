@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T15:30:00+00:00",
+ "generated": "2026-12-08T15:35:53+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -331,21 +331,6 @@
    "url": "https://www.pulchri.nl/nl/tentoonstellingen/hollandse-aquarellistenkring-nat-en-droog/",
    "price": null,
    "description": "Hollandse Aquarellistenkring - Nat en Droog 21-11-2026 t/m 13-12-2026",
-   "source": "venue agenda"
-  },
-  {
-   "id": "2c5f30070e90",
-   "venue_id": "pulchri-studio",
-   "venue_name": "Pulchri Studio",
-   "title": "Siebrand Weitenberg - Ik weet een Es te staan… Yggdrasil is zijn naam",
-   "type": "exhibition",
-   "start": "2026-11-21",
-   "end": "2026-12-13",
-   "time": "12:00-17:00",
-   "one_off": false,
-   "url": "https://www.pulchri.nl/nl/tentoonstellingen/siebrand-weitenberg-ik-weet-een-es-te-staan-yggdrasil-is-zijn-naam/",
-   "price": "Free",
-   "description": "Siebrand Weitenberg - Ik weet een Es te staan… Yggdrasil is zijn naam 21-11-2026 t/m 13-12-2026",
    "source": "venue agenda"
   },
   {
@@ -1069,6 +1054,21 @@
    "source": "denhaag.com snapshot"
   },
   {
+   "id": "64f44ec6ef45",
+   "venue_id": "pulchri-studio",
+   "venue_name": "Pulchri Studio",
+   "title": "Siebrand Weitenberg – Ik weet een Es te staan… Yggdrasil is zijn naam",
+   "type": "exhibition",
+   "start": "2026-12-03",
+   "end": "2026-12-13",
+   "time": "12:00-17:00",
+   "one_off": false,
+   "url": "https://denhaag.com/en/calendar/siebrand-weitenberg-ik-weet-een-es-te-staan-yggdrasil-is-zijn-naam",
+   "price": "Free",
+   "description": null,
+   "source": "denhaag.com snapshot"
+  },
+  {
    "id": "3a16fa1f10ea",
    "venue_id": "louwman-museum",
    "venue_name": "Louwman Museum",
@@ -1320,7 +1320,7 @@
    "one_off": true,
    "url": "https://www.beeldenaanzee.nl/en/events/after-hours-x-christmas-edition",
    "price": null,
-   "description": "11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
+   "description": "After Hours 11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
    "source": "venue agenda"
   },
   {
@@ -1414,10 +1414,10 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "4fdadc118612",
+   "id": "50b8205ff494",
    "venue_id": "page-not-found",
    "venue_name": "Page Not Found",
-   "title": "FLOWER WORKSHOP — by Shiang Shiang Chung",
+   "title": "FLOWER WORKSHOP — by Shiang Shiang Chung from OPM florist",
    "type": "workshop",
    "start": "2026-12-12",
    "end": "2026-12-12",
@@ -1425,7 +1425,7 @@
    "one_off": true,
    "url": "https://page-not-found.nl/2026/12/07/flower-workshop-by-shiang-shiang-chung/",
    "price": null,
-   "description": "12/12/2026 FLOWER WORKSHOP — by Shiang Shiang Chung",
+   "description": "12/12/2026 FLOWER WORKSHOP — by Shiang Shiang Chung from OPM florist",
    "source": "venue agenda"
   },
   {
@@ -1486,6 +1486,21 @@
    "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
    "price": null,
    "description": "De kunstenaar wordt gezien Zondag 13 december 2026 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
+   "source": "venue agenda"
+  },
+  {
+   "id": "bcba1b39c261",
+   "venue_id": "pulchri-studio",
+   "venue_name": "Pulchri Studio",
+   "title": "Ik weet een Es te staan… Yggdrasil is zijn naam",
+   "type": "lecture",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": null,
+   "one_off": true,
+   "url": "https://www.pulchri.nl/nl/tentoonstellingen/siebrand-weitenberg-ik-weet-een-es-te-staan-yggdrasil-is-zijn-naam/",
+   "price": null,
+   "description": "Wees van harte welkom bij de Artist Talk met Siebrand Weitenberg , kunstenaar van de tentoonstelling ‘ Ik weet een Es te staan… Yggdrasil is zijn naam ’ . Onder leiding van Lennart Kok vertelt Siebrand over zijn werk, zijn inspiratie en het verhaal achter deze bijzondere tentoonstelling. Wij nodigen u van harte uit om te komen luisteren naar een boeiend gesprek en de kunstwerken te ontdekken. Na a",
    "source": "venue agenda"
   },
   {
@@ -1712,6 +1727,21 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
+  },
+  {
+   "id": "9f1d87debc14",
+   "venue_id": "nest",
+   "venue_name": "Nest",
+   "title": "Verwend Nest - Kinderworkshop",
+   "type": "event",
+   "start": "2026-12-23",
+   "end": "2026-12-23",
+   "time": "15:00",
+   "one_off": true,
+   "url": "https://www.nestruimte.nl/events/verwend-nest-kinderworkshop-2?year=2026&month=12",
+   "price": null,
+   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 23 dec 2026 , 13 : 30 – 23 dec 2026 , 15 : 00 Deze maand",
+   "source": "venue agenda"
   },
   {
    "id": "722e7dbab676",
