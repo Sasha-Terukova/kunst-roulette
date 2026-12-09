@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T15:35:53+00:00",
+ "generated": "2026-12-09T18:00:36+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -274,21 +274,6 @@
    "source": "hoogtij"
   },
   {
-   "id": "97103903a279",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Een nagelaten bekentenis – Marcellus Emants",
-   "type": "exhibition",
-   "start": "2026-11-04",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/een-nagelaten-bekentenis-marcellus-emants/",
-   "price": null,
-   "description": "Een nagelaten bekentenis – Marcellus Emants 4 november - 27 december 2026 In november is in de bestuurskamer de stripexpositie ‘Een nagelaten bekentenis’, geïnspireerd op het boek van Marcellus Emants. Marcellus Emants hoorde tot de Haagse Kunstkringleden van het eerste uur. Hij was de eerste voorzitter van de afdeling Fraaie Letteren binnen de vereniging. Hij wilde de Kunstkring “iets bijzonders",
-   "source": "venue agenda"
-  },
-  {
    "id": "05ca73dce6f4",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -469,21 +454,6 @@
    "source": "hoogtij"
   },
   {
-   "id": "7604e6012ada",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "4 Nu",
-   "type": "exhibition",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/4-nu/",
-   "price": null,
-   "description": "4 Nu 2 december - 27 december 2026 Annemarie Spijkerman, toont hoe het tekenen terrein heeft gewonnen op het schilderen. De Haagse etser Wim Bettenhausen exposeert met een selectie van zijn werk, zowel schilderijen als etsen. Beeldhouwer Wieke Terpstra toont ruimtelijk werk van staal. De schilderijen van de veelzijdige kunstenaar Louis de Leeuwe tonen veelal abstract werk met hier en daar figurat",
-   "source": "venue agenda"
-  },
-  {
    "id": "ab209f2e7250",
    "venue_id": "de-affiche-galerij",
    "venue_name": "De Affiche Galerij",
@@ -497,21 +467,6 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "758f6cd1dca6",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Duo expositie van Theo Overgaauw en Susanne van der Kleij",
-   "type": "exhibition",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/duo-expositie-van-theo-overgaauw-en-susanne-van-der-kleij/",
-   "price": null,
-   "description": "Duo expositie van Theo Overgaauw en Susanne van der Kleij 2 december - 27 december Duo expositie met werk van Theo Overgaauw en Susanne van der Kleij Lees meer",
-   "source": "venue agenda"
   },
   {
    "id": "befbd90f9c9d",
@@ -1264,21 +1219,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "6803346c9bb1",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Buurtkoffie",
-   "type": "event",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/buurtkoffie/",
-   "price": null,
-   "description": "Buurtkoffie dinsdag 8 december 2026 - 10 30 tot 12 00 uur Maandelijkse koffieochtend met een gevarieerd programma. Voor buurtbewoners van Buurtschap Centrum 2005 € 2,00 contant aan zaal Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "63e6f0f47d77",
    "venue_id": "escher-in-the-palace",
    "venue_name": "Escher in the Palace",
@@ -1474,21 +1414,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "83693e2bbc83",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "De kunstenaar wordt gezien",
-   "type": "lecture",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
-   "price": null,
-   "description": "De kunstenaar wordt gezien Zondag 13 december 2026 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "bcba1b39c261",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1564,21 +1489,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "5f0e3ea269f5",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Haags Historisch Cafe",
-   "type": "event",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/haags-historisch-cafe/",
-   "price": null,
-   "description": "Haags Historisch Cafe vrijdag 18 december 2026 - 17 00 tot 20 00 uur Iedere derde vrijdag van de maand biedt het Haags Historisch Café een interessant programma in de Haagse Kunstkring. Deze keer weer met de traditionele kerstquiz van Kees Stal! Voor iedereen, welkom! € 5,00 Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "f8ca37befb90",
    "venue_id": "the-grey-space",
    "venue_name": "The Grey Space",
@@ -1606,21 +1516,6 @@
    "url": "https://www.pulchri.nl/nl/tentoonstellingen/arthur-stam-op-aarde/",
    "price": "Free",
    "description": "Arthur Stam - Op Aarde 19-12-2026 t/m 17-01-2027",
-   "source": "venue agenda"
-  },
-  {
-   "id": "6dfba59cdf57",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Artlab Met Een Groei En Woekerproces",
-   "type": "music",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "15:00",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/artlab-met-een-groei-en-woekerproces/",
-   "price": null,
-   "description": "In december 2026 transformeren kunstenaars Magriet Mostert en Judith Aardse het ARTLAB van de Haagse Kunstkring in een veranderend groei- en woekerproces. Hun beeldende kunst groeit live door de ruimte, versterkt door Henk van der Winden (letteren) en Martin Alvarez (muziek). Ook bezoekers kunnen bijdragen. Mis de live woekersessies op zaterdag 5, 12 en 19 december niet, vanaf 15.00 uur! De openin",
    "source": "venue agenda"
   },
   {
@@ -1759,21 +1654,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "191f178fae65",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Midwinter concert",
-   "type": "music",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/midwinter-concert/",
-   "price": null,
-   "description": "Midwinter concert zaterdag 2 januari 2027 Midwinter markeert het diepste punt van de winter: de langste nacht en de kortste dag van het jaar. In de donkere periode net na de feestdagen creëert accordeoniste Erica Roozendaal in het concert Midwinter ruimte voor bezinning en verstilling. De winter wordt gevierd in al haar gedaanten. Op de accordeon horen we de duisternis, de stilte, uitgestrekte lan",
-   "source": "venue agenda"
-  },
-  {
    "id": "0b622968e91d",
    "venue_id": "atrium-city-hall",
    "venue_name": "Atrium City Hall",
@@ -1804,36 +1684,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "d2cc3d65a650",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Nieuwjaarsreceptie En Opening Ledenpresentatie Nieuw",
-   "type": "opening",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "time": "16:00",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/nieuwjaarsreceptie-en-opening-ledenpresentatie-nieuw/",
-   "price": null,
-   "description": "Op zaterdag 9 januari 2027 om 16.00 uur bent u welkom op de nieuwjaarsreceptie van de Haagse Kunstkring aan de Denneweg 64. Op dezelfde middag opent de ledenpresentatie NIEUW. Alle zalen van de HKK zijn dan ingericht met nieuw werk van onze leden. Over de presentatie en de deelnemende leden volgt later meer informatie op deze website. Proost met ons op het nieuwe jaar. Op naar een mooi kunstjaar!",
-   "source": "venue agenda"
-  },
-  {
-   "id": "17359e99b387",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Aanschuiftafel",
-   "type": "event",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/aanschuiftafel/",
-   "price": null,
-   "description": "Aanschuiftafel dinsdag 12 januari 2027 - 17 00 tot 20 00 uur Maandelijks gezamenlijke maaltijd voor leden, introducés, donateurs en vrijwilligers. Uitsluitend voor leden van de Haagse Kunstkring 15 euro voor de maaltijd en drankjes afrekenen aan de bar Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "a11fa840e0f0",
    "venue_id": "the-grey-space",
    "venue_name": "The Grey Space",
@@ -1846,21 +1696,6 @@
    "url": "https://thegreyspace.net/program/ontspoord/",
    "price": "€16,00 - 22,00",
    "description": "Fri 15 Jan Hosted by ONTSPOORD ONTSPOORD ONTSPOORD brings emerging talent and established artists together for a collective journey through electronic music",
-   "source": "venue agenda"
-  },
-  {
-   "id": "f7f629850f20",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Sociëteit De Bock",
-   "type": "event",
-   "start": "2027-01-22",
-   "end": "2027-01-22",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/sociteit-de-bock/",
-   "price": null,
-   "description": "Sociëteit De Bock vrijdag 22 januari 2027 - 17 00 tot 19 00 uur Sociëteit De Bock, de plek waar kunst, cultuur en gezelligheid samenkomen! Iedere 4e vrijdag van de maand is Sociëteit De Bock geopend. Voor leden, vrijwilligers, donateurs en introducés Toegang vrij Lees meer",
    "source": "venue agenda"
   },
   {
@@ -1952,21 +1787,6 @@
    "price": "€10,00 - 195,00",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "becc418f3dab",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "KUNST WERKT",
-   "type": "event",
-   "start": "2027-02-04",
-   "end": "2027-02-04",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/kunst-werkt/",
-   "price": null,
-   "description": "KUNST WERKT Donderdag 4 februari 2027 - 16 00 tot 18 00 uur Tijdens KUNST WERKT vertellen de kunstenaars die de komende maand exposeren over hun werk, hun ideeën en hun werkwijze. Voor alle vrijwilligers, kunstlievende leden en donateurs van de HKK Voor alle vrijwilligers, kunstlievende leden en donateurs van de HKK Lees meer",
-   "source": "venue agenda"
   },
   {
    "id": "71b6ad750d31",
