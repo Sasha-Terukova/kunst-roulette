@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T19:47:57+00:00",
+ "generated": "2026-12-11T20:59:37+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1264,36 +1264,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "27d70dec82eb",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "After Hours X Christmas Edition",
-   "type": "event",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "18:00",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/after-hours-x-christmas-edition",
-   "price": null,
-   "description": "11 December 2026 18:00 On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Read article",
-   "source": "venue agenda"
-  },
-  {
-   "id": "d8082085c32f",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "Open Studio",
-   "type": "workshop",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "18:00",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
-   "price": null,
-   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. After Hours 11 December 2026 18:00 After Hours X Christmas On Friday 11 December, Museum Beelden aan Zee will kick off the winter season with a festive Christmas edition of After Hours. From 6.00 pm to 11.00 pm, you can visit the museum to enjoy an evening of art, music and winter treats. Exhib",
-   "source": "venue agenda"
-  },
-  {
    "id": "654a2b8f77a8",
    "venue_id": "nest",
    "venue_name": "Nest",
@@ -1305,7 +1275,7 @@
    "one_off": true,
    "url": "https://www.nestruimte.nl/events/opening-scruffy-lesbian-art?year=2026&month=12",
    "price": null,
-   "description": "Opening Scruffy Lesbian Art and Likeminded Spirits Opening Gratis toegang 11 dec 2026 , 20 : 00 – 11 dec 2026 , 23 : 00 Deze week",
+   "description": "Opening Scruffy Lesbian Art and Likeminded Spirits Opening Gratis toegang 11 dec 2026 , 20 : 00 – 11 dec 2026 , 23 : 00 Nu te zien",
    "source": "venue agenda"
   },
   {
@@ -1320,7 +1290,7 @@
    "one_off": false,
    "url": "https://www.nestruimte.nl/exhibitions/scruffy-lesbian-art-and-likeminded-spirits",
    "price": null,
-   "description": "Scruffy Lesbian Art and Likeminded Spirits 11 december 2026 – 21 februari 2027 Deze week",
+   "description": "Scruffy Lesbian Art and Likeminded Spirits 11 december 2026 – 21 februari 2027 Nu te zien",
    "source": "venue agenda"
   },
   {
@@ -1651,6 +1621,21 @@
    "url": "https://www.beeldenaanzee.nl/en/events/masterclass-boetseren",
    "price": null,
    "description": "Exhibition 20 December 2026 10:30 Masterclass Boetseren Ontdek in deze masterclass hoe je, geïnspireerd door Alberto Giacometti, met koperdraad en was een expressieve sculptuur maakt.",
+   "source": "venue agenda"
+  },
+  {
+   "id": "9de97d2fa4a3",
+   "venue_id": "museum-beelden-aan-zee",
+   "venue_name": "Museum Beelden aan Zee",
+   "title": "Open Studio",
+   "type": "workshop",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "time": "10:30",
+   "one_off": true,
+   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
+   "price": null,
+   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Exhibition 20 December 2026 10:30 Masterclass Boetseren Ontdek in deze masterclass hoe je, geïnspireerd door Alberto Giacometti, met koperdraad en was een expressieve sculptuur maakt. Kids 22 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people wi",
    "source": "venue agenda"
   },
   {
