@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T20:59:37+00:00",
+ "generated": "2026-12-12T19:45:29+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -317,21 +317,6 @@
    "price": "€0,00 - 5,00",
    "description": "In de tentoonstelling They’ve Got Your Eyes trekt kunstenaar Rachel Maclean op kritische wijze parallellen tussen de huidige AI-boom en de industriële revolutie. Centraal in de tentoonstelling staat de gelijknamige film, aangevuld met 3D-prints en schilderijen die de beelden van de film tot leven brengen. + Open Studio tijdens HOOGTIJ: Can Sleep Talkers Talk to Each Other? – Natalia Śliwowska De a",
    "source": "hoogtij"
-  },
-  {
-   "id": "bfb902cadca7",
-   "venue_id": "pulchri-studio",
-   "venue_name": "Pulchri Studio",
-   "title": "Hollandse Aquarellistenkring - Nat en Droog",
-   "type": "exhibition",
-   "start": "2026-11-21",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.pulchri.nl/nl/tentoonstellingen/hollandse-aquarellistenkring-nat-en-droog/",
-   "price": null,
-   "description": "Hollandse Aquarellistenkring - Nat en Droog 21-11-2026 t/m 13-12-2026",
-   "source": "venue agenda"
   },
   {
    "id": "ef2f4247c534",
@@ -1264,21 +1249,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "654a2b8f77a8",
-   "venue_id": "nest",
-   "venue_name": "Nest",
-   "title": "Opening Scruffy Lesbian Art and Likeminded Spirits",
-   "type": "opening",
-   "start": "2026-12-11",
-   "end": "2026-12-11",
-   "time": "20:00-23:00",
-   "one_off": true,
-   "url": "https://www.nestruimte.nl/events/opening-scruffy-lesbian-art?year=2026&month=12",
-   "price": null,
-   "description": "Opening Scruffy Lesbian Art and Likeminded Spirits Opening Gratis toegang 11 dec 2026 , 20 : 00 – 11 dec 2026 , 23 : 00 Nu te zien",
-   "source": "venue agenda"
-  },
-  {
    "id": "f95a22bac31f",
    "venue_id": "nest",
    "venue_name": "Nest",
@@ -1294,19 +1264,19 @@
    "source": "venue agenda"
   },
   {
-   "id": "eb32816e9302",
+   "id": "58e0b8ed4598",
    "venue_id": "the-grey-space",
    "venue_name": "The Grey Space",
-   "title": "THE SAND PARTY RETURNS: LIFE AFTER THE WARM UP II",
+   "title": "The Sand Party Returns: Life After The Warm Up II",
    "type": "event",
    "start": "2026-12-11",
-   "end": "2026-12-11",
+   "end": "2026-12-12",
    "time": "19:00",
    "one_off": true,
-   "url": "https://thegreyspace.net/program/the-sand-party-returns-life-after-the-warm-up-ii/",
+   "url": "https://denhaag.com/en/calendar/the-sand-party-returns-life-after-the-warm-up-ii",
    "price": "€15,00 - 30,00",
-   "description": "Fri 11 Dec Hosted by Royal Surfclub THE SAND PARTY RETURNS: LIFE AFTER THE WARM UP II Ten tons of sand will transform the basement of The Grey Space into a temporary indoor coastline",
-   "source": "venue agenda"
+   "description": null,
+   "source": "denhaag.com snapshot"
   },
   {
    "id": "e27ec7482e57",
@@ -1337,21 +1307,6 @@
    "price": "€8,00 - 14,50",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "50b8205ff494",
-   "venue_id": "page-not-found",
-   "venue_name": "Page Not Found",
-   "title": "FLOWER WORKSHOP — by Shiang Shiang Chung from OPM florist",
-   "type": "workshop",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": null,
-   "one_off": true,
-   "url": "https://page-not-found.nl/2026/12/07/flower-workshop-by-shiang-shiang-chung/",
-   "price": null,
-   "description": "12/12/2026 FLOWER WORKSHOP — by Shiang Shiang Chung from OPM florist",
-   "source": "venue agenda"
   },
   {
    "id": "b87867490715",
@@ -1744,6 +1699,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "19884c3d957b",
+   "venue_id": "pulchri-studio",
+   "venue_name": "Pulchri Studio",
+   "title": "Marten Hazelaar - Van Vlieland tot Venetië",
+   "type": "exhibition",
+   "start": "2027-01-09",
+   "end": "2027-02-07",
+   "time": null,
+   "one_off": false,
+   "url": "https://www.pulchri.nl/nl/tentoonstellingen/marten-hazelaar-van-vlieland-tot-veneti/",
+   "price": null,
+   "description": "Marten Hazelaar - Van Vlieland tot Venetië 09-01-2027 t/m 07-02-2027",
+   "source": "venue agenda"
+  },
+  {
    "id": "d2cc3d65a650",
    "venue_id": "haagse-kunstkring",
    "venue_name": "Haagse Kunstkring",
@@ -1756,6 +1726,21 @@
    "url": "https://haagsekunstkring.nl/activiteiten/nieuwjaarsreceptie-en-opening-ledenpresentatie-nieuw/",
    "price": null,
    "description": "Op zaterdag 9 januari 2027 om 16.00 uur bent u welkom op de nieuwjaarsreceptie van de Haagse Kunstkring aan de Denneweg 64. Op dezelfde middag opent de ledenpresentatie NIEUW. Alle zalen van de HKK zijn dan ingericht met nieuw werk van onze leden. Over de presentatie en de deelnemende leden volgt later meer informatie op deze website. Proost met ons op het nieuwe jaar. Op naar een mooi kunstjaar!",
+   "source": "venue agenda"
+  },
+  {
+   "id": "985e135def81",
+   "venue_id": "pulchri-studio",
+   "venue_name": "Pulchri Studio",
+   "title": "Ronald Lindgreen 1916-1999 - Vroege werken uit familiebezit",
+   "type": "exhibition",
+   "start": "2027-01-09",
+   "end": "2027-02-09",
+   "time": null,
+   "one_off": false,
+   "url": "https://www.pulchri.nl/nl/tentoonstellingen/ronald-lindgreen-1916-1999-vroege-werken-uit-familiebezit/",
+   "price": null,
+   "description": "Ronald Lindgreen 1916-1999 - Vroege werken uit familiebezit 09-01-2027 t/m 09-02-2027",
    "source": "venue agenda"
   },
   {
