@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T19:45:29+00:00",
+ "generated": "2026-12-13T19:12:12+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1264,81 +1264,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "58e0b8ed4598",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "The Sand Party Returns: Life After The Warm Up II",
-   "type": "event",
-   "start": "2026-12-11",
-   "end": "2026-12-12",
-   "time": "19:00",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/the-sand-party-returns-life-after-the-warm-up-ii",
-   "price": "€15,00 - 30,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "e27ec7482e57",
-   "venue_id": "escher-in-the-palace",
-   "venue_name": "Escher in the Palace",
-   "title": "Escher for the blind and visually impaired",
-   "type": "event",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "09:30-11:00",
-   "one_off": true,
-   "url": "https://www.escherinhetpaleis.nl/en/whats-on/agenda/escher-for-the-blind-and-visually-impaired-121226",
-   "price": null,
-   "description": "Guided tour 12 December 2026 | 09:30 - 11:00 Escher for the blind and visually impaired Several times a year, Escher in The Palace organises special guided tours for those who are blind or visually impaired. Before regular opening hours, between 09.30 and 11.00, we open our doors and take you on a tour of a number of masterpieces from the museum’s permanent exhibition. Read more ﻿",
-   "source": "venue agenda"
-  },
-  {
-   "id": "fb8f9c03392f",
-   "venue_id": "escher-in-the-palace",
-   "venue_name": "Escher in the Palace",
-   "title": "Escher for visually impaired visitors",
-   "type": "tour",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "09:30",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/escher-for-visually-impaired-visitors",
-   "price": "€8,00 - 14,50",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "b87867490715",
-   "venue_id": "mauritshuis",
-   "venue_name": "Mauritshuis",
-   "title": "Paint and Sip: Portrait Painting",
-   "type": "workshop",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "15:30",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/paint-and-sip-portrait-painting",
-   "price": "€15,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "4021f481955f",
-   "venue_id": "rijksmuseum-meermanno",
-   "venue_name": "Rijksmuseum Meermanno",
-   "title": "The Living Poets",
-   "type": "lecture",
-   "start": "2026-12-12",
-   "end": "2026-12-12",
-   "time": "20:00",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/the-living-poets",
-   "price": "€0,00 - 13,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
    "id": "5dd4e123b8c7",
    "venue_id": "atrium-city-hall",
    "venue_name": "Atrium City Hall",
@@ -1354,21 +1279,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "83693e2bbc83",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "De kunstenaar wordt gezien",
-   "type": "lecture",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
-   "price": null,
-   "description": "De kunstenaar wordt gezien Zondag 13 december 2026 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "bcba1b39c261",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1382,6 +1292,21 @@
    "price": null,
    "description": "Wees van harte welkom bij de Artist Talk met Siebrand Weitenberg , kunstenaar van de tentoonstelling ‘ Ik weet een Es te staan… Yggdrasil is zijn naam ’ . Onder leiding van Lennart Kok vertelt Siebrand over zijn werk, zijn inspiratie en het verhaal achter deze bijzondere tentoonstelling. Wij nodigen u van harte uit om te komen luisteren naar een boeiend gesprek en de kunstwerken te ontdekken. Na a",
    "source": "venue agenda"
+  },
+  {
+   "id": "4e0b1f683e70",
+   "venue_id": "atrium-city-hall",
+   "venue_name": "Atrium City Hall",
+   "title": "Kerst-Sing-ALong 2026",
+   "type": "event",
+   "start": "2026-12-13",
+   "end": "2026-12-13",
+   "time": "20:00-22:00",
+   "one_off": true,
+   "url": "https://atriumcityhall.nl/index.html",
+   "price": null,
+   "description": "Zondagavond 13 december 2026 organiseert Stichting Atrium voor het 11de jaar op een rij de Kerst-Sing-ALong in het Atrium van het Stadhuis in Den Haag. Gregor Bak en Francis van Broekhuizen hebben na 10 jaar afscheid genomen. Daarom heeft Stichting Atrium niemand minder dan Cor Bakker en Karin Bloemen benaderd om het stokje over te [&hellip;]",
+   "source": "website"
   },
   {
    "id": "e8a2e07dd6c2",
@@ -1771,6 +1696,21 @@
    "url": "https://thegreyspace.net/program/ontspoord/",
    "price": "€16,00 - 22,00",
    "description": "Fri 15 Jan Hosted by ONTSPOORD ONTSPOORD ONTSPOORD brings emerging talent and established artists together for a collective journey through electronic music",
+   "source": "venue agenda"
+  },
+  {
+   "id": "1dd67286650d",
+   "venue_id": "haagse-kunstkring",
+   "venue_name": "Haagse Kunstkring",
+   "title": "De kunstenaar wordt gezien",
+   "type": "lecture",
+   "start": "2027-01-17",
+   "end": "2027-01-17",
+   "time": null,
+   "one_off": true,
+   "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
+   "price": null,
+   "description": "De kunstenaar wordt gezien Zondag 17 januari 2027 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
    "source": "venue agenda"
   },
   {
