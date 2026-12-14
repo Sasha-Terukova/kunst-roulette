@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T19:12:12+00:00",
+ "generated": "2026-12-14T20:59:54+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -319,21 +319,6 @@
    "source": "hoogtij"
   },
   {
-   "id": "ef2f4247c534",
-   "venue_id": "parterretrap",
-   "venue_name": "Parterretrap",
-   "title": "Behind the scenes - Bernice Nauta",
-   "type": "exhibition",
-   "start": "2026-11-27",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.hoogtij.net/galerie/parterretrap/",
-   "price": null,
-   "description": "Wat gebeurt er als iemand anders jouw plaats inneemt? Als iemand op je lijkt, zich als jou gedraagt of zelfs voor jou doorgaat? Aan de hand van de dubbelganger onderzoekt Bernice Nauta hoe onze identiteit gevormd wordt door de rollen die we spelen en de mensen die we imiteren. In Behind the scenes staat niet alleen de wereld achter de schermen van een filmset centraal, maar ook de verborgen kanten",
-   "source": "hoogtij"
-  },
-  {
    "id": "1d6051d1dd15",
    "venue_id": "atelier-ferron",
    "venue_name": "Atelier Ferron",
@@ -645,21 +630,6 @@
    "one_off": false,
    "url": "https://denhaag.com/en/calendar/hold-on-identity-and-intimacy-in-late-medieval-book-of-hours",
    "price": "€0,00 - 13,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "a2c80e87830b",
-   "venue_id": "pulchri-studio",
-   "venue_name": "Pulchri Studio",
-   "title": "Hollandse Aquarellisten Kring",
-   "type": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-13",
-   "time": "12:00-17:00",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/hollandse-aquarellisten-kring",
-   "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
   },
@@ -1039,21 +1009,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "64f44ec6ef45",
-   "venue_id": "pulchri-studio",
-   "venue_name": "Pulchri Studio",
-   "title": "Siebrand Weitenberg – Ik weet een Es te staan… Yggdrasil is zijn naam",
-   "type": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-13",
-   "time": "12:00-17:00",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/siebrand-weitenberg-ik-weet-een-es-te-staan-yggdrasil-is-zijn-naam",
-   "price": "Free",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
    "id": "3a16fa1f10ea",
    "venue_id": "louwman-museum",
    "venue_name": "Louwman Museum",
@@ -1264,51 +1219,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "5dd4e123b8c7",
-   "venue_id": "atrium-city-hall",
-   "venue_name": "Atrium City Hall",
-   "title": "Christmas-Sing-Along 2026",
-   "type": "music",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "20:00-22:00",
-   "one_off": true,
-   "url": "https://denhaag.com/en/calendar/christmas-sing-along-2026",
-   "price": "€12,50 - 40,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "bcba1b39c261",
-   "venue_id": "pulchri-studio",
-   "venue_name": "Pulchri Studio",
-   "title": "Ik weet een Es te staan… Yggdrasil is zijn naam",
-   "type": "lecture",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": null,
-   "one_off": true,
-   "url": "https://www.pulchri.nl/nl/tentoonstellingen/siebrand-weitenberg-ik-weet-een-es-te-staan-yggdrasil-is-zijn-naam/",
-   "price": null,
-   "description": "Wees van harte welkom bij de Artist Talk met Siebrand Weitenberg , kunstenaar van de tentoonstelling ‘ Ik weet een Es te staan… Yggdrasil is zijn naam ’ . Onder leiding van Lennart Kok vertelt Siebrand over zijn werk, zijn inspiratie en het verhaal achter deze bijzondere tentoonstelling. Wij nodigen u van harte uit om te komen luisteren naar een boeiend gesprek en de kunstwerken te ontdekken. Na a",
-   "source": "venue agenda"
-  },
-  {
-   "id": "4e0b1f683e70",
-   "venue_id": "atrium-city-hall",
-   "venue_name": "Atrium City Hall",
-   "title": "Kerst-Sing-ALong 2026",
-   "type": "event",
-   "start": "2026-12-13",
-   "end": "2026-12-13",
-   "time": "20:00-22:00",
-   "one_off": true,
-   "url": "https://atriumcityhall.nl/index.html",
-   "price": null,
-   "description": "Zondagavond 13 december 2026 organiseert Stichting Atrium voor het 11de jaar op een rij de Kerst-Sing-ALong in het Atrium van het Stadhuis in Den Haag. Gregor Bak en Francis van Broekhuizen hebben na 10 jaar afscheid genomen. Daarom heeft Stichting Atrium niemand minder dan Cor Bakker en Karin Bloemen benaderd om het stokje over te [&hellip;]",
-   "source": "website"
-  },
-  {
    "id": "e8a2e07dd6c2",
    "venue_id": "atrium-city-hall",
    "venue_name": "Atrium City Hall",
@@ -1324,6 +1234,21 @@
    "source": "denhaag.com snapshot"
   },
   {
+   "id": "794263f680bf",
+   "venue_id": "page-not-found",
+   "venue_name": "Page Not Found",
+   "title": "PUBLISHING RESIDENCY — “Ornamental Politics: An Update”, a talk by Silvio Lorusso",
+   "type": "lecture",
+   "start": "2026-12-16",
+   "end": "2026-12-16",
+   "time": null,
+   "one_off": true,
+   "url": "https://page-not-found.nl/2026/12/14/publishing-residency-ornamental-politics-an-update-a-talk-by-silvio-lorusso/",
+   "price": null,
+   "description": "16/12/2026 PUBLISHING RESIDENCY — “Ornamental Politics: An Update”, a talk by Silvio Lorusso",
+   "source": "venue agenda"
+  },
+  {
    "id": "9ff9520f52a7",
    "venue_id": "nest",
    "venue_name": "Nest",
@@ -1335,7 +1260,7 @@
    "one_off": true,
    "url": "https://www.nestruimte.nl/events/verwend-nest-44?year=2026&month=12",
    "price": null,
-   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 16 dec 2026 , 13 : 30 – 16 dec 2026 , 15 : 00 Deze maand",
+   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 16 dec 2026 , 13 : 30 – 16 dec 2026 , 15 : 00 Deze week",
    "source": "venue agenda"
   },
   {
@@ -1564,6 +1489,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "ade8c86d17c9",
+   "venue_id": "page-not-found",
+   "venue_name": "Page Not Found",
+   "title": "WINTER BREAK",
+   "type": "event",
+   "start": "2026-12-24",
+   "end": "2026-12-24",
+   "time": null,
+   "one_off": true,
+   "url": "https://page-not-found.nl/2026/12/14/winter-break/",
+   "price": null,
+   "description": "24/12/2026 WINTER BREAK",
+   "source": "venue agenda"
+  },
+  {
    "id": "722e7dbab676",
    "venue_id": "museon-omniversum",
    "venue_name": "Museon - Omniversum",
@@ -1711,6 +1651,21 @@
    "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
    "price": null,
    "description": "De kunstenaar wordt gezien Zondag 17 januari 2027 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
+   "source": "venue agenda"
+  },
+  {
+   "id": "9f45503bdc4a",
+   "venue_id": "the-grey-space",
+   "venue_name": "The Grey Space",
+   "title": "SUN//DOWN",
+   "type": "music",
+   "start": "2027-01-22",
+   "end": "2027-01-22",
+   "time": null,
+   "one_off": true,
+   "url": "https://thegreyspace.net/program/sun-down-2/",
+   "price": null,
+   "description": "Fri 22 Jan Hosted by WavForm SUN//DOWN A community-driven DJ initiative creating space for emerging DJs and new sounds in The Hague",
    "source": "venue agenda"
   },
   {
