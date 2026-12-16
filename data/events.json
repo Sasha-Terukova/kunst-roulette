@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T20:59:54+00:00",
+ "generated": "2026-12-16T00:27:57+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -452,21 +452,6 @@
    "price": null,
    "description": "4 Nu 2 december - 27 december 2026 Annemarie Spijkerman, toont hoe het tekenen terrein heeft gewonnen op het schilderen. De Haagse etser Wim Bettenhausen exposeert met een selectie van zijn werk, zowel schilderijen als etsen. Beeldhouwer Wieke Terpstra toont ruimtelijk werk van staal. De schilderijen van de veelzijdige kunstenaar Louis de Leeuwe tonen veelal abstract werk met hier en daar figurat",
    "source": "venue agenda"
-  },
-  {
-   "id": "ab209f2e7250",
-   "venue_id": "de-affiche-galerij",
-   "venue_name": "De Affiche Galerij",
-   "title": "Als stenen konden spreken",
-   "type": "exhibition",
-   "start": "2026-12-02",
-   "end": "2026-12-14",
-   "time": "05:30-23:30",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/als-stenen-konden-spreken",
-   "price": "Free",
-   "description": null,
-   "source": "denhaag.com snapshot"
   },
   {
    "id": "758f6cd1dca6",
@@ -1530,7 +1515,7 @@
    "one_off": true,
    "url": "https://haagsekunstkring.nl/activiteiten/midwinter-concert/",
    "price": null,
-   "description": "Midwinter concert zaterdag 2 januari 2027 Midwinter markeert het diepste punt van de winter: de langste nacht en de kortste dag van het jaar. In de donkere periode net na de feestdagen creëert accordeoniste Erica Roozendaal in het concert Midwinter ruimte voor bezinning en verstilling. De winter wordt gevierd in al haar gedaanten. Op de accordeon horen we de duisternis, de stilte, uitgestrekte lan",
+   "description": "Midwinter concert zaterdag 2 januari 2027 - 14 00 Midwinter markeert het diepste punt van de winter: de langste nacht en de kortste dag van het jaar. In de donkere periode net na de feestdagen creëert accordeoniste Erica Roozendaal in het concert Midwinter ruimte voor bezinning en verstilling. De winter wordt gevierd in al haar gedaanten. Op de accordeon horen we de duisternis, de stilte, uitgestr",
    "source": "venue agenda"
   },
   {
@@ -1547,6 +1532,21 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
+  },
+  {
+   "id": "f14db3389f51",
+   "venue_id": "the-grey-space",
+   "venue_name": "The Grey Space",
+   "title": "State_of_absence",
+   "type": "event",
+   "start": "2027-01-08",
+   "end": "2027-01-08",
+   "time": null,
+   "one_off": true,
+   "url": "https://thegreyspace.net/program/state_of_absence/",
+   "price": null,
+   "description": "Fri 8 Jan → Sun 17 Jan Presented by The Grey Space State_of_absence Our first exhibition of the year explores the limits of human perception and the things that remain hidden beyond what we can see, hear or understand",
+   "source": "venue agenda"
   },
   {
    "id": "c2431537bf42",
@@ -1786,6 +1786,21 @@
    "url": "https://stroom.nl/stroom-algemeen/activiteiten/positions-shimmers",
    "price": null,
    "description": "12 FEB 2027 tot 9 MEI 2027 Positions: Shimmers Lees verder",
+   "source": "venue agenda"
+  },
+  {
+   "id": "218266770f42",
+   "venue_id": "haagse-kunstkring",
+   "venue_name": "Haagse Kunstkring",
+   "title": "SOUNDLAB",
+   "type": "event",
+   "start": "2027-02-25",
+   "end": "2027-02-25",
+   "time": null,
+   "one_off": true,
+   "url": "https://haagsekunstkring.nl/activiteiten/soundlab/",
+   "price": null,
+   "description": "SOUNDLAB Donderdag 25 februari 2027 - 10 00 tot 12 00 uur Eens per maand vindt Soundlab plaats: een ontmoetingsplek waar leden uit alle uitvoerende kunsten hun ideeën, vragen, muziek en projecten kunnen delen en hierop feedback ontvangen. Het biedt kunstenaars en musici de mogelijkheid om ook tijdens het maakproces advies te vragen en elkaar verder te helpen. Voor leden van de Haagse Kunstkring To",
    "source": "venue agenda"
   },
   {
