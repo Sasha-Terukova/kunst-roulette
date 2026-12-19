@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T10:38:33+00:00",
+ "generated": "2026-12-19T10:08:29+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -139,6 +139,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "490c037213b4",
+   "venue_id": "kunstmuseum-den-haag",
+   "venue_name": "Kunstmuseum Den Haag",
+   "title": "Mondrian & The Road to Abstraction",
+   "type": "exhibition",
+   "start": "2026-07-04",
+   "end": "2027-01-03",
+   "time": null,
+   "one_off": false,
+   "url": "https://www.kunstmuseum.nl/en/mondrian",
+   "price": null,
+   "description": "Reflections on Fashion 04 July 2026 till 03 January 2027 View exhibition Base Line 25 April 2026 till 14 February 2027 View exhibition Mondrian & The Road to Abstraction Continuous View exhibition Blue Loves You Continuous View exhibition KM (New) Icons Continuous View exhibition Mix & Match - Antonis Pittas 18 July 2026 till 14 March 2027 View exhibition Murals in the stairwells Continuous View e",
+   "source": "venue agenda"
+  },
+  {
    "id": "21603d1cc94a",
    "venue_id": "kunstmuseum-den-haag",
    "venue_name": "Kunstmuseum Den Haag",
@@ -148,9 +163,9 @@
    "end": "2027-01-03",
    "time": "10:00-17:00",
    "one_off": false,
-   "url": "https://www.kunstmuseum.nl/en/exhibitions/reflections-fashion",
+   "url": "https://www.kunstmuseum.nl/en/exhibitions/upcoming",
    "price": "€0,00 - 22,00",
-   "description": "Reflections on Fashion 04 July 2026 till 03 January 2027 View exhibition",
+   "description": "Exhibitions Current Upcoming Archive Reflections on Fashion 04 July 2026 till 03 January 2027 View exhibition Base Line 25 April 2026 till 14 February 2027 View exhibition Mondrian & The Road to Abstraction Continuous View exhibition Blue Loves You Continuous View exhibition KM (New) Icons Continuous View exhibition Mix & Match - Antonis Pittas 18 July 2026 till 14 March 2027 View exhibition Mural",
    "source": "venue agenda"
   },
   {
@@ -163,24 +178,9 @@
    "end": "2027-03-14",
    "time": "10:00-17:00",
    "one_off": false,
-   "url": "https://www.kunstmuseum.nl/en/exhibitions/upcoming",
+   "url": "https://www.kunstmuseum.nl/en/exhibitions/mix-match-antonis-pittas",
    "price": "€0,00 - 22,00",
-   "description": "Exhibitions Current Upcoming Archive Mix & Match - Antonis Pittas 18 July 2026 till 14 March 2027 View exhibition Reflections on Fashion 04 July 2026 till 03 January 2027 View exhibition Mondrian & The Road to Abstraction Continuous View exhibition Base Line 25 April 2026 till 14 February 2027 View exhibition KM (New) Icons Continuous View exhibition Blue Loves You Continuous View exhibition Mural",
-   "source": "venue agenda"
-  },
-  {
-   "id": "aea5247e6cf8",
-   "venue_id": "kunstmuseum-den-haag",
-   "venue_name": "Kunstmuseum Den Haag",
-   "title": "Mondrian & The Road to Abstraction",
-   "type": "exhibition",
-   "start": "2026-07-18",
-   "end": "2027-03-14",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.kunstmuseum.nl/en/mondrian",
-   "price": null,
-   "description": "Mix & Match - Antonis Pittas 18 July 2026 till 14 March 2027 View exhibition Reflections on Fashion 04 July 2026 till 03 January 2027 View exhibition Mondrian & The Road to Abstraction Continuous View exhibition Base Line 25 April 2026 till 14 February 2027 View exhibition KM (New) Icons Continuous View exhibition Blue Loves You Continuous View exhibition Murals in the stairwells Continuous View e",
+   "description": "Mix & Match - Antonis Pittas 18 July 2026 till 14 March 2027 View exhibition",
    "source": "venue agenda"
   },
   {
@@ -1247,36 +1247,6 @@
    "price": "Free",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "5f0e3ea269f5",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Haags Historisch Cafe",
-   "type": "event",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/haags-historisch-cafe/",
-   "price": null,
-   "description": "Haags Historisch Cafe vrijdag 18 december 2026 - 17 00 tot 20 00 uur Iedere derde vrijdag van de maand biedt het Haags Historisch Café een interessant programma in de Haagse Kunstkring. Deze keer weer met de traditionele kerstquiz van Kees Stal! Voor iedereen, welkom! € 5,00 Lees meer",
-   "source": "venue agenda"
-  },
-  {
-   "id": "f8ca37befb90",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "The Grey Space Invites: Vinidepooh & Friends",
-   "type": "event",
-   "start": "2026-12-18",
-   "end": "2026-12-18",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/the-grey-space-invites-vinidepooh-friends/",
-   "price": null,
-   "description": "Fri 18 Dec Presented by The Grey Space The Grey Space Invites: Vinidepooh & Friends An all-night basement club night spotlighting emerging DJs from The Hague and beyond during Vinidepooh & Friends",
-   "source": "venue agenda"
   },
   {
    "id": "1760298210a1",
