@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T10:08:29+00:00",
+ "generated": "2026-12-20T10:14:32+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -904,21 +904,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "bf237a03c703",
-   "venue_id": "the-prison-gate-museum",
-   "venue_name": "The Prison Gate Museum",
-   "title": "Museum de Gevangenpoort",
-   "type": "exhibition",
-   "start": "2026-12-03",
-   "end": "2026-12-19",
-   "time": "10:00-17:00",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/museum-de-gevangenpoort",
-   "price": "€7,50 - 15,00",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
    "id": "1400ae55a2fa",
    "venue_id": "museon-omniversum",
    "venue_name": "Museon - Omniversum",
@@ -1264,21 +1249,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "6dfba59cdf57",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Artlab Met Een Groei En Woekerproces",
-   "type": "music",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": "15:00",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/artlab-met-een-groei-en-woekerproces/",
-   "price": null,
-   "description": "In december 2026 transformeren kunstenaars Magriet Mostert en Judith Aardse het ARTLAB van de Haagse Kunstkring in een veranderend groei- en woekerproces. Hun beeldende kunst groeit live door de ruimte, versterkt door Henk van der Winden (letteren) en Martin Alvarez (muziek). Ook bezoekers kunnen bijdragen. Mis de live woekersessies op zaterdag 5, 12 en 19 december niet, vanaf 15.00 uur! De openin",
-   "source": "venue agenda"
-  },
-  {
    "id": "de14b5fd296f",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1324,51 +1294,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "34513e30d836",
-   "venue_id": "the-grey-space",
-   "venue_name": "The Grey Space",
-   "title": "ØRACULØ x APHØTIC x GWELD (LIVE) x ANIA UTSET",
-   "type": "music",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "time": null,
-   "one_off": true,
-   "url": "https://thegreyspace.net/program/oraculo-x-aphotic-x-gweld-live-x-ania-utset/",
-   "price": null,
-   "description": "Sat 19 Dec Hosted by ØRACULØ ØRACULØ x APHØTIC x GWELD (LIVE) x ANIA UTSET A night of hard techno, industrial sounds and underground rave energy.",
-   "source": "venue agenda"
-  },
-  {
-   "id": "8b200bac6dcd",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "Masterclass Boetseren",
-   "type": "workshop",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": "10:30",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/masterclass-boetseren",
-   "price": null,
-   "description": "Exhibition 20 December 2026 10:30 Masterclass Boetseren Ontdek in deze masterclass hoe je, geïnspireerd door Alberto Giacometti, met koperdraad en was een expressieve sculptuur maakt.",
-   "source": "venue agenda"
-  },
-  {
-   "id": "9de97d2fa4a3",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "Open Studio",
-   "type": "workshop",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "time": "10:30",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
-   "price": null,
-   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Exhibition 20 December 2026 10:30 Masterclass Boetseren Ontdek in deze masterclass hoe je, geïnspireerd door Alberto Giacometti, met koperdraad en was een expressieve sculptuur maakt. Kids 22 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people wi",
-   "source": "venue agenda"
-  },
-  {
    "id": "40605dc6429a",
    "venue_id": "museum-beelden-aan-zee",
    "venue_name": "Museum Beelden aan Zee",
@@ -1381,6 +1306,21 @@
    "url": "https://www.beeldenaanzee.nl/en/events/open-atelier-2",
    "price": null,
    "description": "Kids 22 December 2026 10:00 Open Atelier",
+   "source": "venue agenda"
+  },
+  {
+   "id": "228068a9d62c",
+   "venue_id": "museum-beelden-aan-zee",
+   "venue_name": "Museum Beelden aan Zee",
+   "title": "Open Studio",
+   "type": "workshop",
+   "start": "2026-12-22",
+   "end": "2026-12-22",
+   "time": "10:00",
+   "one_off": true,
+   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
+   "price": null,
+   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Kids 22 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people with Alzheimer's disease or other forms of dementia. Exhibition Plaster workshop During the workshop, you will become acquainted with the large collection of plaster casts that the museu",
    "source": "venue agenda"
   },
   {
