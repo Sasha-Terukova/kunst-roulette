@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T10:14:32+00:00",
+ "generated": "2026-12-21T11:55:31+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -361,21 +361,6 @@
    "url": "https://www.hoogtij.net/galerie/atelier-ferron/",
    "price": null,
    "description": "In zijn solotentoonstelling LOG – tekeningen 2025-2026 toont beeldend kunstenaar, muzikant en dichter Marc Fabels een ruime selectie uit zijn recente werk. Fabels laat in zijn tekeningen als altijd de grillige, natuurlijke patronen van bomen en duinpartijen zien, maar blijft zijn blik – en hand van tekenen – ook verruimen: van de patronen in blokken hout, de schijnbare willekeur van verspreide boo",
-   "source": "hoogtij"
-  },
-  {
-   "id": "deca3533a704",
-   "venue_id": "helicopter",
-   "venue_name": "Helicopter",
-   "title": "Opening De Poort - anna andrejew & Asrafun nahar Ruhin, Channa Boon, Rhona Eve Clews & Vita Soul Wilmering, Emiel Zeno.",
-   "type": "opening",
-   "start": "2026-11-27",
-   "end": "2026-12-20",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.hoogtij.net/galerie/helicopter/",
-   "price": null,
-   "description": "Het idee voor de tentoonstelling ontspringt uit de gedachte dat wij weinig verschillen van de afgebladderde stoel die ergens op straat staat. Ook wij bestaan bij de gratie van microformaties en de vele bacteriën die in ons wonen, en ook wij worden iedere nanoseconde opgebouwd en meteen weer afgebroken. Alle kunstenaars in de tentoonstelling zijn in hun werk doordrongen van dit zeer nederig makende",
    "source": "hoogtij"
   },
   {
@@ -765,21 +750,6 @@
    "one_off": false,
    "url": "https://denhaag.com/en/calendar/music-move-feel-connect",
    "price": "€0,00 - 17,95",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "b0f97a813533",
-   "venue_id": "museum-sophiahof-from-indie-to-now",
-   "venue_name": "Museum Sophiahof - from Indië to now",
-   "title": "Making sweets",
-   "type": "workshop",
-   "start": "2026-12-03",
-   "end": "2026-12-20",
-   "time": "11:00-17:00",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/making-sweets",
-   "price": "€34,50",
    "description": null,
    "source": "denhaag.com snapshot"
   },
@@ -1350,7 +1320,7 @@
    "one_off": true,
    "url": "https://www.nestruimte.nl/events/verwend-nest-kinderworkshop-2?year=2026&month=12",
    "price": null,
-   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 23 dec 2026 , 13 : 30 – 23 dec 2026 , 15 : 00 Deze maand",
+   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 23 dec 2026 , 13 : 30 – 23 dec 2026 , 15 : 00 Deze week",
    "source": "venue agenda"
   },
   {
@@ -1516,6 +1486,21 @@
    "url": "https://haagsekunstkring.nl/activiteiten/aanschuiftafel/",
    "price": null,
    "description": "Aanschuiftafel dinsdag 12 januari 2027 - 17 00 tot 20 00 uur Maandelijks gezamenlijke maaltijd voor leden, introducés, donateurs en vrijwilligers. Uitsluitend voor leden van de Haagse Kunstkring 15 euro voor de maaltijd en drankjes afrekenen aan de bar Lees meer",
+   "source": "venue agenda"
+  },
+  {
+   "id": "c37d92c57068",
+   "venue_id": "haagse-kunstkring",
+   "venue_name": "Haagse Kunstkring",
+   "title": "Haags Historisch Cafe",
+   "type": "event",
+   "start": "2027-01-15",
+   "end": "2027-01-15",
+   "time": null,
+   "one_off": true,
+   "url": "https://haagsekunstkring.nl/activiteiten/haags-historisch-cafe/",
+   "price": null,
+   "description": "Haags Historisch Cafe vrijdag 15 januari 2027 - 17 00 tot 20 00 uur Iedere derde vrijdag van de maand biedt het Haags Historisch Café een interessant programma in de Haagse Kunstkring. Voor iedereen, welkom! € 5,00 Lees meer",
    "source": "venue agenda"
   },
   {
