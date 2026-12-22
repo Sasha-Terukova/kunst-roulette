@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T11:55:31+00:00",
+ "generated": "2026-12-22T11:43:41+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1579,6 +1579,21 @@
    "source": "venue agenda"
   },
   {
+   "id": "c1aa2f5d5b3c",
+   "venue_id": "the-grey-space",
+   "venue_name": "The Grey Space",
+   "title": "default#28: RP Boo & XT (Paul Abbott + Seymour Wright), Inweys",
+   "type": "performance",
+   "start": "2027-01-23",
+   "end": "2027-01-23",
+   "time": null,
+   "one_off": true,
+   "url": "https://thegreyspace.net/program/default28-rp-boo-xt-paul-abbott-seymour-wright-inweys/",
+   "price": null,
+   "description": "Sat 23 Jan Hosted by default default#28: RP Boo & XT (Paul Abbott + Seymour Wright), Inweys An experimental evening bringing together Chicago footwork, jazz, club music and improvisation with live performances by RP Boo & XT and Glasgow-based duo Inweys",
+   "source": "venue agenda"
+  },
+  {
    "id": "c97bc909290b",
    "venue_id": "the-grey-space",
    "venue_name": "The Grey Space",
@@ -1726,6 +1741,21 @@
    "url": "https://stroom.nl/stroom-algemeen/activiteiten/positions-shimmers",
    "price": null,
    "description": "12 FEB 2027 tot 9 MEI 2027 Positions: Shimmers Lees verder",
+   "source": "venue agenda"
+  },
+  {
+   "id": "2069abf0a115",
+   "venue_id": "the-grey-space",
+   "venue_name": "The Grey Space",
+   "title": "Drag Music Bingo The Hague",
+   "type": "music",
+   "start": "2027-02-20",
+   "end": "2027-02-20",
+   "time": null,
+   "one_off": true,
+   "url": "https://thegreyspace.net/program/drag-music-bingo-the-hague/",
+   "price": null,
+   "description": "Sat 20 Feb Hosted by Drag Music Bingo Drag Music Bingo The Hague A night of drag, pop anthems and music bingo, hosted by Levyn with DJ TSNMI and a line-up of fabulous performers",
    "source": "venue agenda"
   },
   {
