@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T11:34:08+00:00",
+ "generated": "2026-12-24T11:34:17+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -190,12 +190,12 @@
    "title": "Amelia Rosselli",
    "type": "exhibition",
    "start": "2026-09-05",
-   "end": "2026-12-26",
+   "end": "2027-02-28",
    "time": null,
    "one_off": false,
    "url": "https://www.westdenhaag.nl/exhibitions/26_09_Amelia_Rosselli",
    "price": null,
-   "description": "05.09.2026 — 26.12.2026 ‘In the / babbler / that lives I ask to be inscribed’ The work of Amelia Rosselli press release Saturday 12.12.2026: Literary afternoon event",
+   "description": "05.09.2026 — 28.02.2027 ‘In the / babbler / that lives I ask to be inscribed’ The work of Amelia Rosselli press release Saturday 12.12.2026: Literary afternoon event",
    "source": "venue agenda"
   },
   {
@@ -220,12 +220,12 @@
    "title": "Textura A",
    "type": "exhibition",
    "start": "2026-09-05",
-   "end": "2026-12-26",
+   "end": "2027-01-03",
    "time": "12:00-21:00",
    "one_off": false,
    "url": "https://www.westdenhaag.nl/exhibitions/26_09_Textura_A",
    "price": "€0,00 - 12,50",
-   "description": "05.09.2026 — 26.12.2026 Textura (Lange Voorhout 102) Hoda Afshar, Diane Cescutti, Koenraad Dedobbeleer, Lynnée Denise, Florian Hecker & Marcin Pietruszewski, Josh Kline, Sondra Perry, Johann Wilhelm Ritter press release floorplan",
+   "description": "05.09.2026 — 03.01.2027 Textura (Lange Voorhout 102) Hoda Afshar, Diane Cescutti, Koenraad Dedobbeleer, Lynnée Denise, Florian Hecker & Marcin Pietruszewski, Josh Kline, Sondra Perry, Johann Wilhelm Ritter press release floorplan",
    "source": "venue agenda"
   },
   {
@@ -1279,21 +1279,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "9f1d87debc14",
-   "venue_id": "nest",
-   "venue_name": "Nest",
-   "title": "Verwend Nest - Kinderworkshop",
-   "type": "event",
-   "start": "2026-12-23",
-   "end": "2026-12-23",
-   "time": "15:00",
-   "one_off": true,
-   "url": "https://www.nestruimte.nl/events/verwend-nest-kinderworkshop-2?year=2026&month=12",
-   "price": null,
-   "description": "Verwend Nest - Kinderworkshop Kinderworkshop Gratis toegang 23 dec 2026 , 13 : 30 – 23 dec 2026 , 15 : 00 Deze week",
-   "source": "venue agenda"
-  },
-  {
    "id": "ade8c86d17c9",
    "venue_id": "page-not-found",
    "venue_name": "Page Not Found",
@@ -1322,6 +1307,36 @@
    "price": "€13,50",
    "description": null,
    "source": "denhaag.com snapshot"
+  },
+  {
+   "id": "76e5aac92fa2",
+   "venue_id": "museum-beelden-aan-zee",
+   "venue_name": "Museum Beelden aan Zee",
+   "title": "Open Atelier",
+   "type": "workshop",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "time": "10:00",
+   "one_off": true,
+   "url": "https://www.beeldenaanzee.nl/en/events/open-atelier-2",
+   "price": null,
+   "description": "Kids 29 December 2026 10:00 Open Atelier",
+   "source": "venue agenda"
+  },
+  {
+   "id": "bc03dafee6c7",
+   "venue_id": "museum-beelden-aan-zee",
+   "venue_name": "Museum Beelden aan Zee",
+   "title": "Open Studio",
+   "type": "workshop",
+   "start": "2026-12-29",
+   "end": "2026-12-29",
+   "time": "10:00",
+   "one_off": true,
+   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
+   "price": null,
+   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Kids 29 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people with Alzheimer's disease or other forms of dementia. Exhibition Plaster workshop During the workshop, you will become acquainted with the large collection of plaster casts that the museu",
+   "source": "venue agenda"
   },
   {
    "id": "191f178fae65",
@@ -1846,6 +1861,21 @@
    "url": "https://www.escherinhetpaleis.nl/en/whats-on/agenda/escher-for-the-blind-and-visually-impaired-05062027",
    "price": null,
    "description": "Guided tour 5 June 2027 | 09:30 - 11:00 Escher for the blind and visually impaired Several times a year, Escher in The Palace organises special guided tours for those who are blind or visually impaired. Before regular opening hours, between 09.30 and 11.00, we open our doors and take you on a tour of a number of masterpieces from the museum’s permanent exhibition. Read more ﻿",
+   "source": "venue agenda"
+  },
+  {
+   "id": "75c8b30efc9f",
+   "venue_id": "page-not-found",
+   "venue_name": "Page Not Found",
+   "title": "SUMMER BREAK",
+   "type": "exhibition",
+   "start": "2027-07-20",
+   "end": "2027-08-25",
+   "time": null,
+   "one_off": false,
+   "url": "https://page-not-found.nl/2026/07/13/summer-break-20-july-until-25-august/",
+   "price": null,
+   "description": "SUMMER BREAK — 20 July until 25 August",
    "source": "venue agenda"
   },
   {
