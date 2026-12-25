@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T11:34:17+00:00",
+ "generated": "2026-12-25T11:37:29+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -304,21 +304,6 @@
    "source": "hoogtij"
   },
   {
-   "id": "97103903a279",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Een nagelaten bekentenis – Marcellus Emants",
-   "type": "exhibition",
-   "start": "2026-11-04",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/een-nagelaten-bekentenis-marcellus-emants/",
-   "price": null,
-   "description": "Een nagelaten bekentenis – Marcellus Emants 4 november - 27 december 2026 In november is in de bestuurskamer de stripexpositie ‘Een nagelaten bekentenis’, geïnspireerd op het boek van Marcellus Emants. Marcellus Emants hoorde tot de Haagse Kunstkringleden van het eerste uur. Hij was de eerste voorzitter van de afdeling Fraaie Letteren binnen de vereniging. Hij wilde de Kunstkring “iets bijzonders",
-   "source": "venue agenda"
-  },
-  {
    "id": "05ca73dce6f4",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -452,36 +437,6 @@
    "price": null,
    "description": "Hedendaagse kalligrafie en historische handschriften vormen dit najaar het vertrekpunt voor kunstenaar Vincent de Boer. Als artist in residence in Rijksmuseum Meermanno duikt hij in de eeuwenoude collectie van het museum om inspiratie op te doen voor nieuw werk. In het museum laat hij zijn onderzoek en experimenten samenkomen en neemt hij bezoekers mee in zijn zoektocht naar de eindeloze mogelijkh",
    "source": "hoogtij"
-  },
-  {
-   "id": "7604e6012ada",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "4 Nu",
-   "type": "exhibition",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/4-nu/",
-   "price": null,
-   "description": "4 Nu 2 december - 27 december 2026 Annemarie Spijkerman, toont hoe het tekenen terrein heeft gewonnen op het schilderen. De Haagse etser Wim Bettenhausen exposeert met een selectie van zijn werk, zowel schilderijen als etsen. Beeldhouwer Wieke Terpstra toont ruimtelijk werk van staal. De schilderijen van de veelzijdige kunstenaar Louis de Leeuwe tonen veelal abstract werk met hier en daar figurat",
-   "source": "venue agenda"
-  },
-  {
-   "id": "758f6cd1dca6",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Duo expositie van Theo Overgaauw en Susanne van der Kleij",
-   "type": "exhibition",
-   "start": "2026-12-02",
-   "end": "2026-12-27",
-   "time": null,
-   "one_off": false,
-   "url": "https://haagsekunstkring.nl/activiteiten/duo-expositie-van-theo-overgaauw-en-susanne-van-der-kleij/",
-   "price": null,
-   "description": "Duo expositie van Theo Overgaauw en Susanne van der Kleij 2 december - 27 december Duo expositie met werk van Theo Overgaauw en Susanne van der Kleij Lees meer",
-   "source": "venue agenda"
   },
   {
    "id": "befbd90f9c9d",
@@ -1279,21 +1234,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "ade8c86d17c9",
-   "venue_id": "page-not-found",
-   "venue_name": "Page Not Found",
-   "title": "WINTER BREAK",
-   "type": "event",
-   "start": "2026-12-24",
-   "end": "2026-12-24",
-   "time": null,
-   "one_off": true,
-   "url": "https://page-not-found.nl/2026/12/14/winter-break/",
-   "price": null,
-   "description": "24/12/2026 WINTER BREAK",
-   "source": "venue agenda"
-  },
-  {
    "id": "722e7dbab676",
    "venue_id": "museon-omniversum",
    "venue_name": "Museon - Omniversum",
@@ -1336,21 +1276,6 @@
    "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
    "price": null,
    "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Kids 29 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people with Alzheimer's disease or other forms of dementia. Exhibition Plaster workshop During the workshop, you will become acquainted with the large collection of plaster casts that the museu",
-   "source": "venue agenda"
-  },
-  {
-   "id": "191f178fae65",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Midwinter concert",
-   "type": "music",
-   "start": "2027-01-02",
-   "end": "2027-01-02",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/midwinter-concert/",
-   "price": null,
-   "description": "Midwinter concert zaterdag 2 januari 2027 - 14 00 Midwinter markeert het diepste punt van de winter: de langste nacht en de kortste dag van het jaar. In de donkere periode net na de feestdagen creëert accordeoniste Erica Roozendaal in het concert Midwinter ruimte voor bezinning en verstilling. De winter wordt gevierd in al haar gedaanten. Op de accordeon horen we de duisternis, de stilte, uitgestr",
    "source": "venue agenda"
   },
   {
@@ -1429,21 +1354,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "d2cc3d65a650",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Nieuwjaarsreceptie En Opening Ledenpresentatie Nieuw",
-   "type": "opening",
-   "start": "2027-01-09",
-   "end": "2027-01-09",
-   "time": "16:00",
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/nieuwjaarsreceptie-en-opening-ledenpresentatie-nieuw/",
-   "price": null,
-   "description": "Op zaterdag 9 januari 2027 om 16.00 uur bent u welkom op de nieuwjaarsreceptie van de Haagse Kunstkring aan de Denneweg 64. Op dezelfde middag opent de ledenpresentatie NIEUW. Alle zalen van de HKK zijn dan ingericht met nieuw werk van onze leden. Proost met ons op het nieuwe jaar. Op naar een mooi kunstjaar! We zien u graag op de Denneweg. voor iedereen, welkom! toegang vrij Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "985e135def81",
    "venue_id": "pulchri-studio",
    "venue_name": "Pulchri Studio",
@@ -1456,36 +1366,6 @@
    "url": "https://www.pulchri.nl/nl/tentoonstellingen/ronald-lindgreen-1916-1999-vroege-werken-uit-familiebezit/",
    "price": null,
    "description": "Ronald Lindgreen 1916-1999 - Vroege werken uit familiebezit 09-01-2027 t/m 09-02-2027",
-   "source": "venue agenda"
-  },
-  {
-   "id": "17359e99b387",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Aanschuiftafel",
-   "type": "event",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/aanschuiftafel/",
-   "price": null,
-   "description": "Aanschuiftafel dinsdag 12 januari 2027 - 17 00 tot 20 00 uur Maandelijks gezamenlijke maaltijd voor leden, introducés, donateurs en vrijwilligers. Uitsluitend voor leden van de Haagse Kunstkring 15 euro voor de maaltijd en drankjes afrekenen aan de bar Lees meer",
-   "source": "venue agenda"
-  },
-  {
-   "id": "c37d92c57068",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Haags Historisch Cafe",
-   "type": "event",
-   "start": "2027-01-15",
-   "end": "2027-01-15",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/haags-historisch-cafe/",
-   "price": null,
-   "description": "Haags Historisch Cafe vrijdag 15 januari 2027 - 17 00 tot 20 00 uur Iedere derde vrijdag van de maand biedt het Haags Historisch Café een interessant programma in de Haagse Kunstkring. Voor iedereen, welkom! € 5,00 Lees meer",
    "source": "venue agenda"
   },
   {
@@ -1516,21 +1396,6 @@
    "url": "https://www.westdenhaag.nl/exhibitions/27_01_Ackerfest",
    "price": null,
    "description": "16.01.2027, 19:00 — 01:00 ACKERFEST BLOOD, GUTS, AND ANARCHY Nati Ária Barroso, Dennis Cooper, Leonor Jonker, Hester Scheurwater, LIONSTORM, AnnaMaria Pinaka, Daniel Schulz, Tessel Veneboer, Marianna Maruyama & Hessel Veldman press release",
-   "source": "venue agenda"
-  },
-  {
-   "id": "1dd67286650d",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "De kunstenaar wordt gezien",
-   "type": "lecture",
-   "start": "2027-01-17",
-   "end": "2027-01-17",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/de-kunstenaar-wordt-gezien/",
-   "price": null,
-   "description": "De kunstenaar wordt gezien Zondag 17 januari 2027 - 15 00 tot 17 00 uur Paul de Mol gaat maandelijks in gesprek met zowel kunstenaars als het publiek over de lopende tentoonstellingen​. Voor iedereen, welkom! Toegang vrij Lees meer",
    "source": "venue agenda"
   },
   {
@@ -1699,21 +1564,6 @@
    "source": "denhaag.com snapshot"
   },
   {
-   "id": "becc418f3dab",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "KUNST WERKT",
-   "type": "event",
-   "start": "2027-02-04",
-   "end": "2027-02-04",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/kunst-werkt/",
-   "price": null,
-   "description": "KUNST WERKT Donderdag 4 februari 2027 - 16 00 tot 18 00 uur Tijdens KUNST WERKT vertellen de kunstenaars die de komende maand exposeren over hun werk, hun ideeën en hun werkwijze. Voor alle vrijwilligers, kunstlievende leden en donateurs van de HKK Voor alle vrijwilligers, kunstlievende leden en donateurs van de HKK Lees meer",
-   "source": "venue agenda"
-  },
-  {
    "id": "71b6ad750d31",
    "venue_id": "stroom-den-haag",
    "venue_name": "Stroom Den Haag",
@@ -1741,36 +1591,6 @@
    "url": "https://thegreyspace.net/program/drag-music-bingo-the-hague/",
    "price": null,
    "description": "Sat 20 Feb Hosted by Drag Music Bingo Drag Music Bingo The Hague A night of drag, pop anthems and music bingo, hosted by Levyn with DJ TSNMI and a line-up of fabulous performers",
-   "source": "venue agenda"
-  },
-  {
-   "id": "218266770f42",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "SOUNDLAB",
-   "type": "event",
-   "start": "2027-02-25",
-   "end": "2027-02-25",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/soundlab/",
-   "price": null,
-   "description": "SOUNDLAB Donderdag 25 februari 2027 - 10 00 tot 12 00 uur Eens per maand vindt Soundlab plaats: een ontmoetingsplek waar leden uit alle uitvoerende kunsten hun ideeën, vragen, muziek en projecten kunnen delen en hierop feedback ontvangen. Het biedt kunstenaars en musici de mogelijkheid om ook tijdens het maakproces advies te vragen en elkaar verder te helpen. Voor leden van de Haagse Kunstkring To",
-   "source": "venue agenda"
-  },
-  {
-   "id": "cf4f73598f1c",
-   "venue_id": "haagse-kunstkring",
-   "venue_name": "Haagse Kunstkring",
-   "title": "Sociëteit De Bock",
-   "type": "event",
-   "start": "2027-02-26",
-   "end": "2027-02-26",
-   "time": null,
-   "one_off": true,
-   "url": "https://haagsekunstkring.nl/activiteiten/sociteit-de-bock/",
-   "price": null,
-   "description": "Sociëteit De Bock vrijdag 26 februari 2027 - 17 00 tot 19 00 uur Sociëteit De Bock, de plek waar kunst, cultuur en gezelligheid samenkomen! Iedere 4e vrijdag van de maand is Sociëteit De Bock geopend. Voor leden, vrijwilligers, donateurs en introducés Toegang vrij Lees meer",
    "source": "venue agenda"
   },
   {
