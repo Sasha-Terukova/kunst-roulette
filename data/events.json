@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T11:03:21+00:00",
+ "generated": "2026-12-27T11:14:58+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -199,21 +199,6 @@
    "source": "venue agenda"
   },
   {
-   "id": "6e2afc418744",
-   "venue_id": "west-den-haag-former-american-embassy",
-   "venue_name": "West Den Haag former American Embassy",
-   "title": "In the babbler / that lives I demand to be inscribed",
-   "type": "exhibition",
-   "start": "2026-09-05",
-   "end": "2026-12-26",
-   "time": "12:00-21:00",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/in-the-babbler-that-lives-i-demand-to-be-inscribed",
-   "price": "€0,00 - 12,50",
-   "description": null,
-   "source": "denhaag.com snapshot"
-  },
-  {
    "id": "707c0e5dbebc",
    "venue_id": "west-den-haag-former-american-embassy",
    "venue_name": "West Den Haag former American Embassy",
@@ -221,10 +206,10 @@
    "type": "exhibition",
    "start": "2026-09-05",
    "end": "2027-01-03",
-   "time": "12:00-21:00",
+   "time": null,
    "one_off": false,
    "url": "https://www.westdenhaag.nl/exhibitions/26_09_Textura_A",
-   "price": "€0,00 - 12,50",
+   "price": null,
    "description": "05.09.2026 — 03.01.2027 Textura (Lange Voorhout 102) Hoda Afshar, Diane Cescutti, Koenraad Dedobbeleer, Lynnée Denise, Florian Hecker & Marcin Pietruszewski, Josh Kline, Sondra Perry, Johann Wilhelm Ritter press release floorplan",
    "source": "venue agenda"
   },
@@ -287,21 +272,6 @@
    "price": null,
    "description": "Agenda Stroom heeft een uitgebreid programma van projecten en activiteiten. Houd deze pagina in de gaten voor de laatste updates rondom onze agenda. Voor het archief aan eerdere activiteiten bij Stroom klik hier . SEP '26 25 SEP 2026 tot 3 JAN 2027 Universal Language: Concrete Composure",
    "source": "venue agenda"
-  },
-  {
-   "id": "5690f33e6c6d",
-   "venue_id": "das-leben-am-haverkamp",
-   "venue_name": "Das Leben am Haverkamp",
-   "title": "Screening: Costumes - Jonathan Ho, Karel De Cock, Sixin Zeng en Yamuna Forzani & Ieva Valule.",
-   "type": "screening",
-   "start": "2026-11-02",
-   "end": "2026-12-26",
-   "time": null,
-   "one_off": false,
-   "url": "https://www.hoogtij.net/galerie/das-leben-am-haverkamp/",
-   "price": null,
-   "description": "Dit najaar verandert de gevel van Das Leben am Haverkamp weer in een openluchtbioscoop. Na eerdere edities rondom Alter Egos, Luxury en Fakeness, richten we de schijnwerpers dit keer op het kostuum. Of het nu gaat om uniformen, maskerades, carnavalskleding, drag, cosplay of mascotte pakken; gehuld in een kostuum transformeer je. We onderzoeken hoe het kostuum zich in het schemergebied bevindt tuss",
-   "source": "hoogtij"
   },
   {
    "id": "97103903a279",
