@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T13:14:12+00:00",
+ "generated": "2026-12-29T12:39:51+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1217,36 +1217,6 @@
    "price": "€13,50",
    "description": null,
    "source": "denhaag.com snapshot"
-  },
-  {
-   "id": "76e5aac92fa2",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "Open Atelier",
-   "type": "workshop",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "time": "10:00",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/open-atelier-2",
-   "price": null,
-   "description": "Kids 29 December 2026 10:00 Open Atelier",
-   "source": "venue agenda"
-  },
-  {
-   "id": "bc03dafee6c7",
-   "venue_id": "museum-beelden-aan-zee",
-   "venue_name": "Museum Beelden aan Zee",
-   "title": "Open Studio",
-   "type": "workshop",
-   "start": "2026-12-29",
-   "end": "2026-12-29",
-   "time": "10:00",
-   "one_off": true,
-   "url": "https://www.beeldenaanzee.nl/en/events/open-studio-2",
-   "price": null,
-   "description": "Kids Open Studio Step into the Open Studio and create your own artwork with a rich variety of materials. Kids 29 December 2026 10:00 Open Atelier Accessibility Stays with you Stay with you - Art program for people with Alzheimer's disease or other forms of dementia. Exhibition Plaster workshop During the workshop, you will become acquainted with the large collection of plaster casts that the museu",
-   "source": "venue agenda"
   },
   {
    "id": "191f178fae65",
