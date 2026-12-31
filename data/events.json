@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T11:58:08+00:00",
+ "generated": "2026-12-31T12:26:07+00:00",
  "hoogtij_nights": [
   {
    "edition": 87,
@@ -1187,21 +1187,6 @@
    "price": null,
    "description": "Ron Weijers & 10dence Gallery - Radical Pacifism 19-12-2026 t/m 17-01-2027",
    "source": "venue agenda"
-  },
-  {
-   "id": "4335c0a7eaa8",
-   "venue_id": "escher-in-the-palace",
-   "venue_name": "Escher in the Palace",
-   "title": "Create your own tessellation",
-   "type": "workshop",
-   "start": "2026-12-23",
-   "end": "2026-12-30",
-   "time": "12:30-15:45",
-   "one_off": false,
-   "url": "https://denhaag.com/en/calendar/create-your-own-tessellation-0",
-   "price": "Free",
-   "description": null,
-   "source": "denhaag.com snapshot"
   },
   {
    "id": "722e7dbab676",
